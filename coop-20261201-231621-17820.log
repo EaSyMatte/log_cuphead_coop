@@ -1,0 +1,1702 @@
+23:16:21.404 Cuphead LAN Co-op 0.2.3 pid=17820
+23:16:21.706 Determinismo: WaitForSeconds deterministico su 69 coroutine
+23:16:21.847 Isolamento Random: 11 metodi cosmetici/audio isolati
+23:16:21.847 Patch installate.
+23:16:22.009 sceneLoaded scene_start active=False running=False
+23:16:23.657 sceneLoaded scene_title active=False running=False
+23:16:31.354 sceneLoaded scene_load_helper active=False running=False
+23:16:31.484 sceneLoaded scene_slot_select active=False running=False
+23:16:34.545 sceneLoaded scene_load_helper active=False running=False
+23:16:35.380 sceneLoaded scene_map_world_1 active=False running=False
+23:16:37.942 sceneLoaded scene_load_helper active=False running=False
+23:16:38.759 sceneLoaded scene_level_frogs active=False running=False
+23:16:45.297 sceneLoaded scene_load_helper active=False running=False
+23:16:46.064 sceneLoaded scene_map_world_1 active=False running=False
+23:16:49.108 sceneLoaded scene_load_helper active=False running=False
+23:16:49.387 sceneLoaded scene_title active=False running=False
+23:16:56.912 sceneLoaded scene_load_helper active=False running=False
+23:16:57.018 sceneLoaded scene_slot_select active=False running=False
+23:16:58.690 Host in ascolto su TCP 28147
+23:17:00.014 Slot 0 scelto: attendo il giocatore 2
+23:17:11.501 Guest connesso da 100.109.0.17:63656
+23:17:11.516 Messaggio 1 (228B) stato=Hosting
+23:17:11.572 Richiesta di connessione da DESKTOP-L6AB4MS: attendo conferma host
+23:17:12.208 Ospite accettato: DESKTOP-L6AB4MS
+23:17:12.211 Inizio sessione: host=True slot=0 vuoto=False D=2 ping=-1
+23:17:12.213 Determinismo: fixedDeltaTime originale=0.01666667 vSync=1 target=60
+23:17:12.214 Entro in partita: slot 0
+23:17:12.623 Barriera dati seq=1 hash=6f951a98 sc=scene_map_world_4 link=True
+23:17:12.670 Messaggio 6 (30B) stato=InGame
+23:17:12.768 sceneLoaded scene_load_helper active=True running=False
+23:17:14.138 Reseed pre-Awake da AudioManagerComponent seq=1
+23:17:14.177 sceneLoaded scene_map_world_4 active=True running=False
+23:17:14.225 Messaggio 12 (4B) stato=InGame
+23:17:14.227 Barriera superata: scene_map_world_4 seq=1
+23:17:15.637 Caricamento completato: scene_map_world_4 epoch=1 frame=83
+23:17:18.838 Barriera dati seq=2 hash=6f951a98 sc=scene_level_dice_palace_main link=True
+23:17:18.852 Messaggio 6 (41B) stato=InGame
+23:17:18.956 sceneLoaded scene_load_helper active=True running=False
+23:17:19.936 Reseed pre-Awake da AudioManagerComponent seq=2
+23:17:19.965 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:17:20.025 Messaggio 12 (4B) stato=InGame
+23:17:20.027 Barriera superata: scene_level_dice_palace_main seq=2
+23:17:21.336 Caricamento completato: scene_level_dice_palace_main epoch=2 frame=77
+23:17:29.996 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=d04e3e2a p1=c410aaac,c396ff9a,hp4,sm00000000 p2=c384eab3,c396ff99,hp4,sm00000000 controlli=13 desync=0
+23:17:33.228 Barriera dati seq=3 hash=6f951a98 sc=scene_level_dice_palace_booze link=True
+23:17:33.246 Messaggio 6 (42B) stato=InGame
+23:17:33.349 sceneLoaded scene_load_helper active=True running=False
+23:17:34.180 Reseed pre-Awake da AudioManagerComponent seq=3
+23:17:34.210 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:17:34.296 Messaggio 12 (4B) stato=InGame
+23:17:34.298 Barriera superata: scene_level_dice_palace_booze seq=3
+23:17:35.606 Caricamento completato: scene_level_dice_palace_booze epoch=3 frame=77
+23:17:44.253 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=6be84a7f p1=c39d9554,c39c7f99,hp3,sm41080000 p2=c353aabc,c39c7f99,hp3,sm40aafffd controlli=26 desync=0
+23:17:54.194 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=ad03eff1 p1=c3aa9551,c3126022,hp2,sm42058000 p2=c3a5955c,c2e62911,hp1,sm413ef339 controlli=36 desync=0
+23:18:01.168 DESYNC (Soft) epoch=3 frame=1620
+  locale: f=1620 fx=1620 sc=scene_level_dice_palace_booze rng=a2c5e07b p1=c3c95552,c39c7f99,hp2,sm421ac000 p2=c276aae9,c39c7f98,hp0,sm4188ccd5
+  remoto: f=1620 fx=1620 sc=scene_level_dice_palace_booze rng=a2c5e07b p1=c3c95552,c39c7f99,hp2,sm421ac000 p2=c276aae9,c39c7f98,hp0,sm418a39a2
+23:18:01.185 Correzione sincronizzazione 1 su scene_level_dice_palace_booze frame=1622
+23:18:04.134 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=fabd848a p1=c3e5eaa5,c39c7f99,hp2,sm42480000 p2=c276aae9,41d8d450,hp1,sm4188ccd5 controlli=46 desync=1
+23:18:14.073 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=f8671a23 p1=c3b42aa5,c21d482f,hp0,sm3f080000 p2=c3adc006,c39c7f99,hp0,sm41b4f9a8 controlli=56 desync=1
+23:18:15.232 Barriera dati seq=4 hash=0069b071 sc=scene_level_dice_palace_main link=True
+23:18:15.244 Messaggio 6 (41B) stato=InGame
+23:18:15.349 sceneLoaded scene_load_helper active=True running=False
+23:18:16.296 Reseed pre-Awake da AudioManagerComponent seq=4
+23:18:16.324 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:18:16.455 Messaggio 12 (4B) stato=InGame
+23:18:16.457 Barriera superata: scene_level_dice_palace_main seq=4
+23:18:17.575 Caricamento completato: scene_level_dice_palace_main epoch=4 frame=65
+23:18:26.421 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=4ed7ac78 p1=c3f67ff7,c396ff99,hp3,sm00000000 p2=42115520,c3657e9c,hp3,sm00000000 controlli=67 desync=1
+23:18:29.667 Barriera dati seq=5 hash=0069b071 sc=scene_level_dice_palace_chips link=True
+23:18:29.682 Messaggio 6 (42B) stato=InGame
+23:18:29.784 sceneLoaded scene_load_helper active=True running=False
+23:18:30.751 Reseed pre-Awake da AudioManagerComponent seq=5
+23:18:30.782 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:18:30.884 Messaggio 12 (4B) stato=InGame
+23:18:30.886 Barriera superata: scene_level_dice_palace_chips seq=5
+23:18:32.196 Caricamento completato: scene_level_dice_palace_chips epoch=5 frame=77
+23:18:40.844 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=b07a5746 p1=c2aeaa9d,c388ff98,hp3,sm4041cccb p2=c350aaba,c308cf9f,hp3,sm40a54cca controlli=80 desync=1
+23:18:50.784 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=47648e94 p1=c3aa3ffb,c388ff99,hp3,sm40d87ffc p2=c2dd0011,c388ff98,hp2,sm4172400d controlli=90 desync=1
+23:19:00.725 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=19689ac0 p1=4394eaad,c388ff98,hp3,sm413ee66d p2=43807ffe,c388ff98,hp2,sm41b9400f controlli=100 desync=1
+23:19:10.664 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=9e77a061 p1=c3395550,c388ff99,hp3,sm41add341 p2=c31f8009,c388ff99,hp2,sm41fc39b2 controlli=110 desync=1
+23:19:18.383 Barriera dati seq=6 hash=9df0aa34 sc=scene_level_dice_palace_main link=True
+23:19:18.398 Messaggio 6 (41B) stato=InGame
+23:19:18.510 sceneLoaded scene_load_helper active=True running=False
+23:19:19.455 Reseed pre-Awake da AudioManagerComponent seq=6
+23:19:19.482 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:19:19.582 Messaggio 12 (4B) stato=InGame
+23:19:19.584 Barriera superata: scene_level_dice_palace_main seq=6
+23:19:20.696 Caricamento completato: scene_level_dice_palace_main epoch=6 frame=65
+23:19:29.540 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=309a1fd5 p1=c23f5562,c396ff98,hp3,sm41beecdd p2=c3eb0000,c396ff99,hp2,sm4206a9a2 controlli=127 desync=1
+23:19:39.480 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=dfdc75f5 p1=c3532ab0,c396ff99,hp3,sm41beecdd p2=c3eb0000,c396ff99,hp2,sm4206a9a2 controlli=137 desync=1
+23:19:49.422 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=a96ea22e p1=c3638006,c396ff99,hp4,sm41beecdd p2=c380d55e,c396ff99,hp3,sm4206a9a2 controlli=147 desync=1
+23:19:50.829 Barriera dati seq=7 hash=9df0aa34 sc=scene_level_dice_palace_rabbit link=True
+23:19:50.831 Messaggio 6 (43B) stato=InGame
+23:19:50.942 sceneLoaded scene_load_helper active=True running=False
+23:19:51.790 Reseed pre-Awake da AudioManagerComponent seq=7
+23:19:51.821 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:19:51.871 Messaggio 12 (4B) stato=InGame
+23:19:51.873 Barriera superata: scene_level_dice_palace_rabbit seq=7
+23:19:53.185 Caricamento completato: scene_level_dice_palace_rabbit epoch=7 frame=77
+23:20:01.833 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=1366ddab p1=c32a555f,c396ff99,hp4,sm41e12015 p2=c38dd55b,c396ff99,hp2,sm421a9cca controlli=158 desync=1
+23:20:11.772 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=7785e467 p1=c28b004a,c396ff98,hp3,sm42159ccd p2=c3a5955b,c396ff99,hp0,sm4239f652 controlli=168 desync=1
+23:20:21.736 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=694eace6 p1=42be550f,c396ff98,hp3,sm3f9f999a p2=c327d563,c396ff99,hp0,sm423ef31c controlli=178 desync=1
+23:20:31.675 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=17f45f20 p1=c3970016,c396ff99,hp1,sm41003ffd p2=c327d563,c396ff99,hp0,sm423ef31c controlli=188 desync=1
+23:20:41.630 Stato f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=a34f8c9f p1=c2640105,c396ff98,hp1,sm418ba66f p2=c327d563,c396ff99,hp0,sm423ef31c controlli=198 desync=1
+23:20:46.797 Barriera dati seq=8 hash=d5772b40 sc=scene_level_dice_palace_main link=True
+23:20:46.800 Messaggio 6 (41B) stato=InGame
+23:20:46.919 sceneLoaded scene_load_helper active=True running=False
+23:20:47.881 Reseed pre-Awake da AudioManagerComponent seq=8
+23:20:47.911 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:20:47.989 Messaggio 12 (4B) stato=InGame
+23:20:47.991 Barriera superata: scene_level_dice_palace_main seq=8
+23:20:49.112 Caricamento completato: scene_level_dice_palace_main epoch=8 frame=65
+23:20:57.958 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=9d50f994 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3ba0004,c396ff99,hp3,sm00000000 controlli=213 desync=1
+23:20:59.879 Barriera dati seq=9 hash=d5772b40 sc=scene_level_dice_palace_booze link=True
+23:20:59.886 Messaggio 6 (42B) stato=InGame
+23:20:59.994 sceneLoaded scene_load_helper active=True running=False
+23:21:00.796 Reseed pre-Awake da AudioManagerComponent seq=9
+23:21:00.826 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:21:00.924 Messaggio 12 (4B) stato=InGame
+23:21:00.926 Barriera superata: scene_level_dice_palace_booze seq=9
+23:21:02.241 Caricamento completato: scene_level_dice_palace_booze epoch=9 frame=77
+23:21:10.894 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=e7af9b9b p1=c3b09553,c37abfb7,hp2,sm41108000 p2=4152aa04,c38c1394,hp2,sm40c1ccc9 controlli=224 desync=1
+23:21:20.835 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=92adcf16 p1=c3a50001,c39c7f99,hp1,sm41c38000 p2=c347d55f,c39c7f99,hp1,sm416f6673 controlli=234 desync=1
+23:21:30.776 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=720035f2 p1=c3ad2aab,4261ccca,hp1,sm421ce000 p2=c3ad6aad,c344547f,hp1,sm420059a0 controlli=244 desync=1
+23:21:40.718 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=806c77bb p1=c3052aaa,c28b498e,hp1,sm421b2000 p2=c3ce1555,c39c7f9a,hp1,sm420f4ffe controlli=254 desync=1
+23:21:46.697 DESYNC (Soft) epoch=9 frame=2760
+  locale: f=2760 fx=2760 sc=scene_level_dice_palace_booze rng=40ceda66 p1=c3bdc002,c39c7f99,hp0,sm4237832e p2=c3ff1551,c39c7f9a,hp1,sm4227898a
+  remoto: f=2760 fx=2760 sc=scene_level_dice_palace_booze rng=40ceda66 p1=c3bdc002,c39c7f99,hp0,sm4236ccc8 p2=c3ff1551,c39c7f9a,hp1,sm4227898a
+23:21:46.714 Correzione sincronizzazione 2 su scene_level_dice_palace_booze frame=2762
+23:21:50.659 Stato f=3000 fx=3000 sc=scene_level_dice_palace_booze rng=7b55f2a5 p1=c3bdc002,c29d4cb4,hp1,sm4237832e p2=c30eaab2,c39c7f98,hp1,sm42480000 controlli=264 desync=2
+23:21:52.694 Barriera dati seq=10 hash=cd216545 sc=scene_level_dice_palace_main link=True
+23:21:52.706 Messaggio 6 (41B) stato=InGame
+23:21:52.817 sceneLoaded scene_load_helper active=True running=False
+23:21:53.782 Reseed pre-Awake da AudioManagerComponent seq=10
+23:21:53.810 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:21:54.002 Messaggio 12 (4B) stato=InGame
+23:21:54.004 Barriera superata: scene_level_dice_palace_main seq=10
+23:21:55.115 Caricamento completato: scene_level_dice_palace_main epoch=10 frame=65
+23:22:03.975 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=275fc029 p1=c1fc0018,c396ff98,hp1,sm4237832e p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=276 desync=2
+23:22:13.847 Barriera dati seq=11 hash=cd216545 sc=scene_level_dice_palace_chips link=True
+23:22:13.861 Messaggio 6 (42B) stato=InGame
+23:22:13.962 sceneLoaded scene_load_helper active=True running=False
+23:22:14.924 Reseed pre-Awake da AudioManagerComponent seq=11
+23:22:14.954 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:22:15.065 Messaggio 12 (4B) stato=InGame
+23:22:15.067 Barriera superata: scene_level_dice_palace_chips seq=11
+23:22:16.374 Caricamento completato: scene_level_dice_palace_chips epoch=11 frame=77
+23:22:25.022 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=3a63b266 p1=c3222aae,c254996f,hp1,sm42480000 p2=c330000e,c388ff99,hp1,sm42480000 controlli=295 desync=2
+23:22:34.962 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=c12bd0eb p1=43acbffb,c388ff98,hp1,sm406f6663 p2=43b9954c,c388ff98,hp1,sm42480000 controlli=305 desync=2
+23:22:39.884 Barriera dati seq=12 hash=6b4674ce sc=scene_level_dice_palace_main link=True
+23:22:39.894 Messaggio 6 (41B) stato=InGame
+23:22:40.006 sceneLoaded scene_load_helper active=True running=False
+23:22:40.953 Reseed pre-Awake da AudioManagerComponent seq=12
+23:22:40.982 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:22:41.087 Messaggio 12 (4B) stato=InGame
+23:22:41.089 Barriera superata: scene_level_dice_palace_main seq=12
+23:22:42.201 Caricamento completato: scene_level_dice_palace_main epoch=12 frame=65
+23:22:51.047 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=64fccc35 p1=c3862aae,c396ff99,hp4,sm00000000 p2=c3adc005,c396ff99,hp4,sm00000000 controlli=319 desync=2
+23:22:53.017 Barriera dati seq=13 hash=6b4674ce sc=scene_level_dice_palace_cigar link=True
+23:22:53.020 Messaggio 6 (42B) stato=InGame
+23:22:53.132 sceneLoaded scene_load_helper active=True running=False
+23:22:54.046 Reseed pre-Awake da AudioManagerComponent seq=13
+23:22:54.076 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:22:54.175 Messaggio 12 (4B) stato=InGame
+23:22:54.177 Barriera superata: scene_level_dice_palace_cigar seq=13
+23:22:55.638 Caricamento completato: scene_level_dice_palace_cigar epoch=13 frame=86
+23:23:04.136 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=4e2c983c p1=c3e49552,c2fff380,hp3,sm41218000 p2=c3dfbffa,c2fff37f,hp4,sm4088cccb controlli=330 desync=2
+23:23:14.078 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=3126f513 p1=44071ffe,c2ff948f,hp2,sm41bb0000 p2=44098aa9,c2ff948e,hp4,sm41338cd1 controlli=340 desync=2
+23:23:24.018 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=93d308b9 p1=c3dd3ff8,c2fff37e,hp1,sm41f68000 p2=c3d5d553,c2fff380,hp2,sm41d76008 controlli=350 desync=2
+23:23:33.977 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=46511994 p1=43bfd55b,c2ff948e,hp1,sm42416000 p2=43a4d55b,c2ff948e,hp2,sm4204a004 controlli=360 desync=2
+23:23:43.916 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=b2808a96 p1=42b0554f,42b7ba6e,hp0,sm42480000 p2=c3b39552,c28fa0a1,hp1,sm4221d65a controlli=370 desync=2
+23:23:53.864 Stato f=3600 fx=3600 sc=scene_level_dice_palace_cigar rng=5c87e9f7 p1=42b0554f,42b7ba6e,hp0,sm42480000 p2=c418b555,41ae509d,hp0,sm42395980 controlli=380 desync=2
+23:23:53.996 Barriera dati seq=14 hash=99ccc20c sc=scene_level_dice_palace_main link=True
+23:23:54.012 Messaggio 6 (41B) stato=InGame
+23:23:54.117 sceneLoaded scene_load_helper active=True running=False
+23:23:55.116 Reseed pre-Awake da AudioManagerComponent seq=14
+23:23:55.145 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:23:55.198 Messaggio 12 (4B) stato=InGame
+23:23:55.200 Barriera superata: scene_level_dice_palace_main seq=14
+23:23:56.314 Caricamento completato: scene_level_dice_palace_main epoch=14 frame=65
+23:24:05.176 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=478409f9 p1=c3af0000,c396ff99,hp3,sm00000000 p2=42735523,42edb13c,hp3,sm00000000 controlli=390 desync=2
+23:24:09.746 Messaggio 6 (42B) stato=InGame
+23:24:09.747 Barriera dati seq=15 hash=99ccc20c sc=scene_level_dice_palace_cigar link=True
+23:24:09.862 sceneLoaded scene_load_helper active=True running=False
+23:24:10.763 Reseed pre-Awake da AudioManagerComponent seq=15
+23:24:10.791 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:24:10.854 Messaggio 12 (4B) stato=InGame
+23:24:10.856 Barriera superata: scene_level_dice_palace_cigar seq=15
+23:24:12.315 Caricamento completato: scene_level_dice_palace_cigar epoch=15 frame=86
+23:24:20.814 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=1a01c702 p1=43c36aa3,c2ff948e,hp3,sm40aa0000 p2=43c8bff8,c2ff948e,hp3,sm407accc9 controlli=404 desync=2
+23:24:30.754 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=e7bdc99f p1=4373d54e,c2ff948e,hp3,sm41b6c000 p2=44114aa7,c253a174,hp3,sm413ef339 controlli=414 desync=2
+23:24:40.695 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=d8b054c8 p1=c3880006,c2fff380,hp3,sm421f6000 p2=c39caaa8,c2fff37e,hp3,sm419b533e controlli=424 desync=2
+23:24:50.641 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=b4144d6a p1=43c77ff8,c2ff948e,hp3,sm42480000 p2=43feaaa6,c2ff948e,hp3,sm41d899ad controlli=434 desync=2
+23:25:00.580 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=79680dd8 p1=c3c95557,c2fff37e,hp3,sm42480000 p2=c39a5552,c2fff380,hp3,sm4208ccd4 controlli=444 desync=2
+23:25:07.859 Messaggio 6 (41B) stato=InGame
+23:25:07.860 Barriera dati seq=16 hash=2170c33b sc=scene_level_dice_palace_main link=True
+23:25:07.979 sceneLoaded scene_load_helper active=True running=False
+23:25:08.926 Reseed pre-Awake da AudioManagerComponent seq=16
+23:25:08.956 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:25:09.038 Messaggio 12 (4B) stato=InGame
+23:25:09.040 Barriera superata: scene_level_dice_palace_main seq=16
+23:25:10.161 Caricamento completato: scene_level_dice_palace_main epoch=16 frame=65
+23:25:19.004 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=3bd3a942 p1=c280555c,c396ff98,hp3,sm42480000 p2=c3eb0000,c396ff99,hp3,sm420e8004 controlli=461 desync=2
+23:25:22.731 Barriera dati seq=17 hash=2170c33b sc=scene_level_dice_palace_rabbit link=True
+23:25:22.741 Messaggio 6 (43B) stato=InGame
+23:25:22.846 sceneLoaded scene_load_helper active=True running=False
+23:25:23.628 Reseed pre-Awake da AudioManagerComponent seq=17
+23:25:23.655 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:25:23.815 Messaggio 12 (4B) stato=InGame
+23:25:23.817 Barriera superata: scene_level_dice_palace_rabbit seq=17
+23:25:25.135 Caricamento completato: scene_level_dice_palace_rabbit epoch=17 frame=77
+23:25:33.789 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=f65baf77 p1=c3af0000,c396ff99,hp4,sm42480000 p2=c3a18006,c396ff99,hp4,sm4224965e controlli=474 desync=2
+23:25:43.736 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=07076fd3 p1=c351d556,c281e000,hp4,sm42480000 p2=c38fbffe,c281e000,hp4,sm3f366666 controlli=484 desync=2
+23:25:53.675 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=440b57e8 p1=c3312abc,c281e000,hp4,sm40ff0000 p2=c38c555b,c281e000,hp4,sm40ef6661 controlli=494 desync=2
+23:26:03.616 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=359b5910 p1=c3816ab5,c281e000,hp4,sm41dc4000 p2=c40beab2,c396ff9a,hp4,sm4185f33b controlli=504 desync=2
+23:26:13.556 Stato f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=bda48e6c p1=c3402ac1,c396ff99,hp4,sm4229a000 p2=c3265565,c396ff99,hp4,sm41c06010 controlli=514 desync=2
+23:26:16.355 Barriera dati seq=18 hash=63ec5bbf sc=scene_level_dice_palace_main link=True
+23:26:16.364 Messaggio 6 (41B) stato=InGame
+23:26:16.482 sceneLoaded scene_load_helper active=True running=False
+23:26:17.444 Reseed pre-Awake da AudioManagerComponent seq=18
+23:26:17.472 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:26:17.539 Messaggio 12 (4B) stato=InGame
+23:26:17.541 Barriera superata: scene_level_dice_palace_main seq=18
+23:26:18.656 Caricamento completato: scene_level_dice_palace_main epoch=18 frame=65
+23:26:27.500 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=2672a5b5 p1=c3af0000,c396ff99,hp4,sm4229a000 p2=42baffe5,c2f80d6c,hp4,sm41c06010 controlli=526 desync=2
+23:26:30.750 Barriera dati seq=19 hash=63ec5bbf sc=scene_level_dice_palace_flying_horse link=True
+23:26:30.752 Messaggio 6 (49B) stato=InGame
+23:26:30.864 sceneLoaded scene_load_helper active=True running=False
+23:26:31.518 Reseed pre-Awake da AudioManagerComponent seq=19
+23:26:31.549 sceneLoaded scene_level_dice_palace_flying_horse active=True running=False
+23:26:31.620 Messaggio 12 (4B) stato=InGame
+23:26:31.623 Barriera superata: scene_level_dice_palace_flying_horse seq=19
+23:26:32.948 Caricamento completato: scene_level_dice_palace_flying_horse epoch=19 frame=77
+23:26:41.594 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_horse rng=b4cf4143 p1=c3947a0d,c2748310,hp4,sm42480000 p2=c3e997e6,42370dee,hp4,sm42153008 controlli=539 desync=2
+23:26:51.534 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_horse rng=3650fd5d p1=c3bf8fb4,431a776c,hp4,sm42480000 p2=c3c3ae04,43435ddf,hp4,sm42480000 controlli=549 desync=2
+23:27:01.475 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_horse rng=b9b0a218 p1=c3aa94f6,433cd558,hp4,sm42480000 p2=c3ba2558,4313aaaa,hp3,sm42480000 controlli=559 desync=2
+23:27:11.413 Stato f=2400 fx=2400 sc=scene_level_dice_palace_flying_horse rng=04e2d971 p1=c382eab0,42ae0000,hp4,sm42480000 p2=c32b555c,430afffe,hp3,sm40300000 controlli=569 desync=2
+23:27:11.545 Barriera dati seq=20 hash=69b9627c sc=scene_level_dice_palace_main link=True
+23:27:11.550 Messaggio 6 (41B) stato=InGame
+23:27:11.668 sceneLoaded scene_load_helper active=True running=False
+23:27:12.655 Reseed pre-Awake da AudioManagerComponent seq=20
+23:27:12.684 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:27:12.732 Messaggio 12 (4B) stato=InGame
+23:27:12.734 Barriera superata: scene_level_dice_palace_main seq=20
+23:27:13.848 Caricamento completato: scene_level_dice_palace_main epoch=20 frame=65
+23:27:22.718 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=32175fa8 p1=3f9553e8,c396ff98,hp4,sm42480000 p2=c3eb0000,c396ff99,hp3,sm3f400000 controlli=579 desync=2
+23:27:32.659 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=2ca52c7a p1=3f9553e8,c33dac54,hp4,sm42480000 p2=c3eb0000,c396ff99,hp3,sm3f400000 controlli=589 desync=2
+23:27:41.189 Barriera dati seq=21 hash=69b9627c sc=scene_level_dice_palace_eight_ball link=True
+23:27:41.205 Messaggio 6 (47B) stato=InGame
+23:27:41.308 sceneLoaded scene_load_helper active=True running=False
+23:27:42.110 Reseed pre-Awake da AudioManagerComponent seq=21
+23:27:42.140 sceneLoaded scene_level_dice_palace_eight_ball active=True running=False
+23:27:42.248 Messaggio 12 (4B) stato=InGame
+23:27:42.250 Barriera superata: scene_level_dice_palace_eight_ball seq=21
+23:27:43.564 Caricamento completato: scene_level_dice_palace_eight_ball epoch=21 frame=77
+23:27:52.219 Stato f=600 fx=600 sc=scene_level_dice_palace_eight_ball rng=f17f12af p1=c3222aae,c3837f99,hp4,sm3f080000 p2=c2560036,c3837f98,hp3,sm40a0ccca controlli=607 desync=2
+23:28:02.174 Stato f=1200 fx=1200 sc=scene_level_dice_palace_eight_ball rng=6c38b0be p1=43a8bff8,c3837f98,hp3,sm40941997 p2=43cdfff2,c3837f98,hp3,sm41538009 controlli=617 desync=2
+23:28:12.115 Stato f=1800 fx=1800 sc=scene_level_dice_palace_eight_ball rng=2779de4f p1=c37baad2,c3837f99,hp2,sm4141c006 p2=c38a6ab9,c3837f99,hp2,sm41af9341 controlli=627 desync=2
+23:28:22.054 Stato f=2400 fx=2400 sc=scene_level_dice_palace_eight_ball rng=97cb0887 p1=43a33ffd,c3837f98,hp0,sm418039a1 p2=42d8ffdd,c33c1d48,hp0,sm41eb6ce3 controlli=637 desync=2
+23:28:24.820 Barriera dati seq=22 hash=9a84613d sc=scene_level_dice_palace_main link=True
+23:28:24.835 Messaggio 6 (41B) stato=InGame
+23:28:24.943 sceneLoaded scene_load_helper active=True running=False
+23:28:25.929 Reseed pre-Awake da AudioManagerComponent seq=22
+23:28:25.957 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:28:26.048 Messaggio 12 (4B) stato=InGame
+23:28:26.050 Barriera superata: scene_level_dice_palace_main seq=22
+23:28:27.179 Caricamento completato: scene_level_dice_palace_main epoch=22 frame=65
+23:28:36.025 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=a001650b p1=3f9553e8,c396ff98,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=649 desync=2
+23:28:43.252 Barriera dati seq=23 hash=9a84613d sc=scene_level_dice_palace_booze link=True
+23:28:43.267 Messaggio 6 (42B) stato=InGame
+23:28:43.372 sceneLoaded scene_load_helper active=True running=False
+23:28:44.207 Reseed pre-Awake da AudioManagerComponent seq=23
+23:28:44.235 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:28:44.328 Messaggio 12 (4B) stato=InGame
+23:28:44.330 Barriera superata: scene_level_dice_palace_booze seq=23
+23:28:45.643 Caricamento completato: scene_level_dice_palace_booze epoch=23 frame=77
+23:28:54.291 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=86159e68 p1=c3c5aaa8,c2baaf70,hp4,sm41080000 p2=42aeffeb,c39c7f98,hp3,sm40f5eb77 controlli=666 desync=2
+23:29:04.231 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=07d853b8 p1=c2caaaae,c39c7f98,hp4,sm41b28000 p2=c3a7d558,c39c7f9a,hp2,sm416f333c controlli=676 desync=2
+23:29:14.180 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=d3694188 p1=c376d55c,c39c7f99,hp3,sm41ee0000 p2=c322aab6,c39c7f99,hp1,sm41bed9a8 controlli=686 desync=2
+23:29:24.121 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=8e85d93b p1=c3a85556,c39c7f99,hp3,sm4212a000 p2=c33b2ab7,c39c7f99,hp1,sm4200e9a5 controlli=696 desync=2
+23:29:34.060 Stato f=3000 fx=3000 sc=scene_level_dice_palace_booze rng=7a6b35b0 p1=c36eaab1,c39c7f99,hp3,sm42480000 p2=c3ec7fff,428b75e6,hp1,sm42164999 controlli=706 desync=2
+23:29:41.084 Barriera dati seq=24 hash=b04ae065 sc=scene_level_dice_palace_main link=True
+23:29:41.094 Messaggio 6 (41B) stato=InGame
+23:29:41.207 sceneLoaded scene_load_helper active=True running=False
+23:29:42.171 Reseed pre-Awake da AudioManagerComponent seq=24
+23:29:42.199 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:29:42.269 Messaggio 12 (4B) stato=InGame
+23:29:42.271 Barriera superata: scene_level_dice_palace_main seq=24
+23:29:43.384 Caricamento completato: scene_level_dice_palace_main epoch=24 frame=65
+23:29:52.229 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=c27caaa0 p1=c3a2c001,c3923c4e,hp3,sm42480000 p2=4398eaa4,c396ff98,hp1,sm42164999 controlli=723 desync=2
+23:30:02.169 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=cc6f4662 p1=418bffea,c2f80d6c,hp3,sm42480000 p2=4398eaa4,c396ff98,hp1,sm42164999 controlli=733 desync=2
+23:30:06.078 Barriera dati seq=25 hash=b04ae065 sc=scene_level_dice_palace_cigar link=True
+23:30:06.087 Messaggio 6 (42B) stato=InGame
+23:30:06.199 sceneLoaded scene_load_helper active=True running=False
+23:30:07.099 Reseed pre-Awake da AudioManagerComponent seq=25
+23:30:07.127 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:30:07.193 Messaggio 12 (4B) stato=InGame
+23:30:07.195 Barriera superata: scene_level_dice_palace_cigar seq=25
+23:30:08.656 Caricamento completato: scene_level_dice_palace_cigar epoch=25 frame=86
+23:30:17.156 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=ca6267e3 p1=c3d9aaa8,c2fff37f,hp3,sm3f880000 p2=c3930009,c2fff380,hp1,sm42253ff7 controlli=746 desync=2
+23:30:27.096 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=1d2ab3e3 p1=43aefffe,c2ff948e,hp3,sm41cf8000 p2=43c09550,c2ff948f,hp1,sm4229865b controlli=756 desync=2
+23:30:37.035 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=c865a8d2 p1=c3c54006,c2fff37e,hp3,sm42256000 p2=43835552,431b14c3,hp0,sm4240531b controlli=766 desync=2
+23:30:46.975 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=7e00fd0c p1=43a2bffa,c2ff948e,hp3,sm42480000 p2=43835552,431b14c3,hp0,sm4240531b controlli=776 desync=2
+23:30:56.916 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=0d22e1e9 p1=c3b0155b,c0dfbad0,hp2,sm42480000 p2=43835552,431b14c3,hp0,sm4240531b controlli=786 desync=2
+23:31:04.005 Barriera dati seq=26 hash=11aab985 sc=scene_level_dice_palace_main link=True
+23:31:04.011 Messaggio 6 (41B) stato=InGame
+23:31:04.126 sceneLoaded scene_load_helper active=True running=False
+23:31:05.073 Reseed pre-Awake da AudioManagerComponent seq=26
+23:31:05.104 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:31:05.193 Messaggio 12 (4B) stato=InGame
+23:31:05.195 Barriera superata: scene_level_dice_palace_main seq=26
+23:31:06.310 Caricamento completato: scene_level_dice_palace_main epoch=26 frame=65
+23:31:15.155 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=c2b1df3a p1=c21eaab7,c396ff98,hp3,sm42480000 p2=c3eb0000,c3938000,hp0,sm4240531b controlli=803 desync=2
+23:31:17.076 Barriera dati seq=27 hash=11aab985 sc=scene_level_dice_palace_rabbit link=True
+23:31:17.076 Messaggio 6 (43B) stato=InGame
+23:31:17.191 sceneLoaded scene_load_helper active=True running=False
+23:31:17.974 Reseed pre-Awake da AudioManagerComponent seq=27
+23:31:18.003 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:31:18.086 Messaggio 12 (4B) stato=InGame
+23:31:18.088 Barriera superata: scene_level_dice_palace_rabbit seq=27
+23:31:19.402 Caricamento completato: scene_level_dice_palace_rabbit epoch=27 frame=77
+23:31:28.048 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=f4dcd769 p1=c3532ab0,c281e000,hp3,sm42480000 p2=c3eb0000,c3938000,hp0,sm4240531b controlli=814 desync=2
+23:31:37.988 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=2c291df4 p1=c2b1558f,43132914,hp3,sm42480000 p2=c3eb0000,c3938000,hp0,sm4240531b controlli=824 desync=2
+23:31:47.927 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=7b2aed4b p1=c35b2ae1,420d5282,hp2,sm41218000 p2=c3eb0000,c3938000,hp0,sm4240531b controlli=834 desync=2
+23:31:56.525 Barriera dati seq=28 hash=ea74ca5a sc=scene_level_dice_palace_main link=True
+23:31:56.533 Messaggio 6 (41B) stato=InGame
+23:31:56.646 sceneLoaded scene_load_helper active=True running=False
+23:31:57.608 Reseed pre-Awake da AudioManagerComponent seq=28
+23:31:57.639 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:31:57.733 Messaggio 12 (4B) stato=InGame
+23:31:57.735 Barriera superata: scene_level_dice_palace_main seq=28
+23:31:58.849 Caricamento completato: scene_level_dice_palace_main epoch=28 frame=65
+23:32:07.694 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=8d7b6d47 p1=c2e2555a,c396ff98,hp2,sm415d0000 p2=c3eb0000,c3938000,hp0,sm4240531b controlli=852 desync=2
+23:32:16.871 Barriera dati seq=29 hash=ea74ca5a sc=scene_level_dice_palace_roulette link=True
+23:32:16.880 Messaggio 6 (45B) stato=InGame
+23:32:16.987 sceneLoaded scene_load_helper active=True running=False
+23:32:17.774 Reseed pre-Awake da AudioManagerComponent seq=29
+23:32:17.804 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+23:32:17.889 Messaggio 12 (4B) stato=InGame
+23:32:17.891 Barriera superata: scene_level_dice_palace_roulette seq=29
+23:32:19.203 Caricamento completato: scene_level_dice_palace_roulette epoch=29 frame=77
+23:32:27.850 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=46518084 p1=c3dc955f,c385ff9a,hp3,sm41921337 p2=c3eb0000,c36b0000,hp0,sm4240531b controlli=871 desync=2
+23:32:37.791 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=5e2851a7 p1=c280003c,434ecb17,hp2,sm41dac00e p2=c3eb0000,c36b0000,hp0,sm4240531b controlli=881 desync=2
+23:32:47.730 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=6bf238dd p1=4380aaac,c2be43ac,hp1,sm420d7002 p2=c3eb0000,c36b0000,hp0,sm4240531b controlli=891 desync=2
+23:32:57.684 Stato f=2400 fx=2400 sc=scene_level_dice_palace_roulette rng=f3bb5362 p1=c337aab1,41d0051a,hp1,sm42327cba p2=c3eb0000,c36b0000,hp0,sm4240531b controlli=901 desync=2
+23:33:02.902 Barriera dati seq=30 hash=4b435daa sc=scene_level_dice_palace_main link=True
+23:33:02.906 Messaggio 6 (41B) stato=InGame
+23:33:03.029 sceneLoaded scene_load_helper active=True running=False
+23:33:04.009 Reseed pre-Awake da AudioManagerComponent seq=30
+23:33:04.037 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:33:04.094 Messaggio 12 (4B) stato=InGame
+23:33:04.096 Barriera superata: scene_level_dice_palace_main seq=30
+23:33:05.210 Caricamento completato: scene_level_dice_palace_main epoch=30 frame=65
+23:33:11.667 Barriera dati seq=31 hash=4b435daa sc=scene_map_world_4 link=True
+23:33:11.670 Messaggio 6 (30B) stato=InGame
+23:33:11.785 sceneLoaded scene_load_helper active=True running=False
+23:33:13.212 Reseed pre-Awake da AudioManagerComponent seq=31
+23:33:13.252 sceneLoaded scene_map_world_4 active=True running=False
+23:33:13.268 Messaggio 12 (4B) stato=InGame
+23:33:13.270 Barriera superata: scene_map_world_4 seq=31
+23:33:14.686 Caricamento completato: scene_map_world_4 epoch=31 frame=83
+23:33:23.270 Stato f=600 fx=600 sc=scene_map_world_4 rng=c44afdad p1=- p2=- controlli=923 desync=2
+23:33:24.561 Barriera dati seq=32 hash=998b7340 sc=scene_level_dice_palace_main link=True
+23:33:24.568 Messaggio 6 (41B) stato=InGame
+23:33:24.679 sceneLoaded scene_load_helper active=True running=False
+23:33:25.632 Reseed pre-Awake da AudioManagerComponent seq=32
+23:33:25.661 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:33:25.729 Messaggio 12 (4B) stato=InGame
+23:33:25.731 Barriera superata: scene_level_dice_palace_main seq=32
+23:33:27.047 Caricamento completato: scene_level_dice_palace_main epoch=32 frame=77
+23:33:35.698 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=2e0749a4 p1=c3cb9553,c2893afa,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=934 desync=2
+23:33:45.639 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=5c99c5ae p1=c3d3bffd,c396ff99,hp3,sm00000000 p2=c403caaa,c36e789c,hp3,sm00000000 controlli=944 desync=2
+23:33:55.578 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=d35874c7 p1=3f9553e8,c396ff98,hp3,sm00000000 p2=c3954007,c396ff99,hp3,sm00000000 controlli=954 desync=2
+23:34:02.801 Barriera dati seq=33 hash=998b7340 sc=scene_level_dice_palace_chips link=True
+23:34:02.813 Messaggio 6 (42B) stato=InGame
+23:34:02.917 sceneLoaded scene_load_helper active=True running=False
+23:34:03.882 Reseed pre-Awake da AudioManagerComponent seq=33
+23:34:03.910 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:34:04.002 Messaggio 12 (4B) stato=InGame
+23:34:04.004 Barriera superata: scene_level_dice_palace_chips seq=33
+23:34:05.311 Caricamento completato: scene_level_dice_palace_chips epoch=33 frame=77
+23:34:13.960 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=59c5aefa p1=c3af0000,c388ff99,hp3,sm4088cccb p2=c3f32aaa,c388ff99,hp3,sm3eb66666 controlli=971 desync=2
+23:34:23.899 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=4c72cae6 p1=c3328002,c388ff99,hp3,sm414a59a1 p2=c3c9955a,c388ff99,hp2,sm40cd332f controlli=981 desync=2
+23:34:33.839 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=1363c16c p1=431daaa8,c388ff98,hp3,sm41add9a7 p2=4371fff2,c388ff98,hp2,sm41804007 controlli=991 desync=2
+23:34:43.779 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=e443c105 p1=c3638002,c388ff99,hp3,sm41f3ace4 p2=c3994009,c388ff99,hp2,sm41c4a677 controlli=1001 desync=2
+23:34:50.603 Barriera dati seq=34 hash=33b98662 sc=scene_level_dice_palace_main link=True
+23:34:50.612 Messaggio 6 (41B) stato=InGame
+23:34:50.729 sceneLoaded scene_load_helper active=True running=False
+23:34:51.676 Reseed pre-Awake da AudioManagerComponent seq=34
+23:34:51.705 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:34:51.806 Messaggio 12 (4B) stato=InGame
+23:34:51.808 Barriera superata: scene_level_dice_palace_main seq=34
+23:34:52.922 Caricamento completato: scene_level_dice_palace_main epoch=34 frame=65
+23:35:01.783 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=e151184f p1=c172aad9,c396ff98,hp3,sm41fc39b2 p2=c3ce6aad,c396ff99,hp2,sm41d00cdf controlli=1017 desync=2
+23:35:11.723 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=6041bd7e p1=c0e00064,c396ff98,hp3,sm41fc39b2 p2=c3adc005,c396ff99,hp2,sm41d00cdf controlli=1027 desync=2
+23:35:21.663 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=8ef6df72 p1=433cffff,c384bc4d,hp3,sm41fc39b2 p2=c3912ab2,c396ff99,hp2,sm41d00cdf controlli=1037 desync=2
+23:35:29.532 Barriera dati seq=35 hash=33b98662 sc=scene_level_dice_palace_flying_horse link=True
+23:35:29.544 Messaggio 6 (49B) stato=InGame
+23:35:29.648 sceneLoaded scene_load_helper active=True running=False
+23:35:30.233 Reseed pre-Awake da AudioManagerComponent seq=35
+23:35:30.263 sceneLoaded scene_level_dice_palace_flying_horse active=True running=False
+23:35:30.370 Messaggio 12 (4B) stato=InGame
+23:35:30.372 Barriera superata: scene_level_dice_palace_flying_horse seq=35
+23:35:31.691 Caricamento completato: scene_level_dice_palace_flying_horse epoch=35 frame=77
+23:35:40.338 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_horse rng=c783d03d p1=c3f90000,4343a222,hp3,sm42351cd9 p2=c402377b,428a5110,hp2,sm421f0670 controlli=1054 desync=2
+23:35:50.321 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_horse rng=151b3d4d p1=c39b036c,42eaaaa8,hp2,sm42480000 p2=43240a4e,43202efc,hp2,sm3f800000 controlli=1064 desync=2
+23:36:00.260 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_horse rng=ff7e70bc p1=c3f1aaa4,43730000,hp2,sm41340000 p2=c40e8d01,42f8e8aa,hp1,sm41e00000 controlli=1074 desync=2
+23:36:09.354 Barriera dati seq=36 hash=057a4ad5 sc=scene_level_dice_palace_main link=True
+23:36:09.360 Messaggio 6 (41B) stato=InGame
+23:36:09.477 sceneLoaded scene_load_helper active=True running=False
+23:36:10.429 Reseed pre-Awake da AudioManagerComponent seq=36
+23:36:10.457 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:36:10.535 Messaggio 12 (4B) stato=InGame
+23:36:10.537 Barriera superata: scene_level_dice_palace_main seq=36
+23:36:11.673 Caricamento completato: scene_level_dice_palace_main epoch=36 frame=65
+23:36:21.017 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=618a2d57 p1=418bffea,c396ff98,hp2,sm419a0000 p2=c3eb0000,c396ff99,hp1,sm42460000 controlli=1093 desync=2
+23:36:29.587 Barriera dati seq=37 hash=057a4ad5 sc=scene_level_dice_palace_eight_ball link=True
+23:36:29.596 Messaggio 6 (47B) stato=InGame
+23:36:29.703 sceneLoaded scene_load_helper active=True running=False
+23:36:30.486 Reseed pre-Awake da AudioManagerComponent seq=37
+23:36:30.513 sceneLoaded scene_level_dice_palace_eight_ball active=True running=False
+23:36:30.618 Messaggio 12 (4B) stato=InGame
+23:36:30.620 Barriera superata: scene_level_dice_palace_eight_ball seq=37
+23:36:31.933 Caricamento completato: scene_level_dice_palace_eight_ball epoch=37 frame=77
+23:36:40.580 Stato f=600 fx=600 sc=scene_level_dice_palace_eight_ball rng=113df319 p1=43875556,c3837f98,hp2,sm41c6266c p2=43852aa3,c3837f98,hp1,sm42480000 controlli=1111 desync=2
+23:36:50.522 Stato f=1200 fx=1200 sc=scene_level_dice_palace_eight_ball rng=ec7ac1fb p1=434dd551,c3837f98,hp2,sm42098cce p2=c30f5575,c3837f98,hp1,sm42480000 controlli=1121 desync=2
+23:37:00.460 Stato f=1800 fx=1800 sc=scene_level_dice_palace_eight_ball rng=720d0dbc p1=c40cd54d,c3837f9a,hp2,sm422b0988 p2=c380d55c,c0e4e884,hp1,sm00000000 controlli=1131 desync=2
+23:37:10.401 Stato f=2400 fx=2400 sc=scene_level_dice_palace_eight_ball rng=618bd3de p1=c3d7aa92,c1891e25,hp2,sm00000000 p2=c380d55c,c3837f99,hp0,sm00000000 controlli=1141 desync=2
+23:37:20.359 Stato f=3000 fx=3000 sc=scene_level_dice_palace_eight_ball rng=30a4f289 p1=439c956f,c3837f98,hp2,sm3fb66667 p2=c380d55c,c3837f99,hp0,sm00000000 controlli=1151 desync=2
+23:37:20.688 Messaggio 6 (41B) stato=InGame
+23:37:20.689 Barriera dati seq=38 hash=97fbec43 sc=scene_level_dice_palace_main link=True
+23:37:20.812 sceneLoaded scene_load_helper active=True running=False
+23:37:21.778 Reseed pre-Awake da AudioManagerComponent seq=38
+23:37:21.807 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:37:21.884 Messaggio 12 (4B) stato=InGame
+23:37:21.886 Barriera superata: scene_level_dice_palace_main seq=38
+23:37:23.001 Caricamento completato: scene_level_dice_palace_main epoch=38 frame=65
+23:37:31.858 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=84bdca30 p1=c0e0005c,c396ff98,hp2,sm3fb66667 p2=c3eb0000,c3938000,hp0,sm00000000 controlli=1161 desync=2
+23:37:33.778 Barriera dati seq=39 hash=97fbec43 sc=scene_level_dice_palace_flying_memory link=True
+23:37:33.781 Messaggio 6 (50B) stato=InGame
+23:37:33.896 sceneLoaded scene_load_helper active=True running=False
+23:37:34.514 Reseed pre-Awake da AudioManagerComponent seq=39
+23:37:34.548 sceneLoaded scene_level_dice_palace_flying_memory active=True running=False
+23:37:34.626 Messaggio 12 (4B) stato=InGame
+23:37:34.628 Barriera superata: scene_level_dice_palace_flying_memory seq=39
+23:37:35.937 Caricamento completato: scene_level_dice_palace_flying_memory epoch=39 frame=77
+23:37:44.584 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_memory rng=fe3e6e7b p1=c3c6143c,c28503bd,hp2,sm3fb66667 p2=c3e10000,c29f999a,hp0,sm00000000 controlli=1172 desync=2
+23:37:54.540 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_memory rng=c29c919f p1=4399fffc,4259ffcd,hp2,sm3fb66667 p2=c3e10000,c29f999a,hp0,sm00000000 controlli=1182 desync=2
+23:38:04.481 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_memory rng=a9187668 p1=c41034a6,c3230345,hp0,sm412acccd p2=c3e10000,c29f999a,hp0,sm00000000 controlli=1192 desync=2
+23:38:07.429 Barriera dati seq=40 hash=7806b49b sc=scene_level_dice_palace_main link=True
+23:38:07.431 Messaggio 6 (41B) stato=InGame
+23:38:07.559 sceneLoaded scene_load_helper active=True running=False
+23:38:08.494 Reseed pre-Awake da AudioManagerComponent seq=40
+23:38:08.525 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:38:08.622 Messaggio 12 (4B) stato=InGame
+23:38:08.624 Barriera superata: scene_level_dice_palace_main seq=40
+23:38:09.743 Caricamento completato: scene_level_dice_palace_main epoch=40 frame=65
+23:38:18.613 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=e0d37b58 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=1204 desync=2
+23:38:28.490 Barriera dati seq=41 hash=7806b49b sc=scene_level_dice_palace_chips link=True
+23:38:28.498 Messaggio 6 (42B) stato=InGame
+23:38:28.608 sceneLoaded scene_load_helper active=True running=False
+23:38:29.578 Reseed pre-Awake da AudioManagerComponent seq=41
+23:38:29.607 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:38:29.706 Messaggio 12 (4B) stato=InGame
+23:38:29.708 Barriera superata: scene_level_dice_palace_chips seq=41
+23:38:31.021 Caricamento completato: scene_level_dice_palace_chips epoch=41 frame=77
+23:38:39.679 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=2be02cdf p1=c3af0000,c388ff99,hp3,sm40a54cca p2=c3fdc000,c34b89b7,hp2,sm40943331 controlli=1223 desync=2
+23:38:49.621 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=01f51973 p1=c373d556,c388ff99,hp3,sm415e4cd7 p2=c38baab2,c388ff99,hp2,sm412b0003 controlli=1233 desync=2
+23:38:59.600 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=058870bd p1=432dffff,c388ff98,hp3,sm41bc19a9 p2=43a6954f,c388ff98,hp2,sm419e2cd8 controlli=1243 desync=2
+23:39:09.553 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=dfa2f496 p1=c36baab5,41149685,hp3,sm41fc39b2 p2=c3458010,c388ff99,hp1,sm41d45346 controlli=1253 desync=2
+23:39:13.678 Barriera dati seq=42 hash=57047010 sc=scene_level_dice_palace_main link=True
+23:39:13.692 Messaggio 6 (41B) stato=InGame
+23:39:13.804 sceneLoaded scene_load_helper active=True running=False
+23:39:14.751 Reseed pre-Awake da AudioManagerComponent seq=42
+23:39:14.780 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:39:14.871 Messaggio 12 (4B) stato=InGame
+23:39:14.873 Barriera superata: scene_level_dice_palace_main seq=42
+23:39:15.991 Caricamento completato: scene_level_dice_palace_main epoch=42 frame=65
+23:39:24.836 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=905cc352 p1=4248aaa0,c296a9ed,hp3,sm41fc39b2 p2=c3e6eaab,c396ff99,hp1,sm41d45346 controlli=1267 desync=2
+23:39:29.409 Barriera dati seq=43 hash=57047010 sc=scene_level_dice_palace_domino link=True
+23:39:29.426 Messaggio 6 (43B) stato=InGame
+23:39:29.529 sceneLoaded scene_load_helper active=True running=False
+23:39:30.415 Reseed pre-Awake da AudioManagerComponent seq=43
+23:39:30.448 sceneLoaded scene_level_dice_palace_domino active=True running=False
+23:39:30.567 Messaggio 12 (4B) stato=InGame
+23:39:30.569 Barriera superata: scene_level_dice_palace_domino seq=43
+23:39:31.889 Caricamento completato: scene_level_dice_palace_domino epoch=43 frame=77
+23:39:40.568 Stato f=600 fx=600 sc=scene_level_dice_palace_domino rng=37ccb6fb p1=c3d0eab6,c3857f99,hp3,sm4210a336 p2=c39eaabb,c3857f99,hp1,sm4200f672 controlli=1281 desync=2
+23:39:50.508 Stato f=1200 fx=1200 sc=scene_level_dice_palace_domino rng=948a99fd p1=42f454f8,c3857f98,hp2,sm42480000 p2=41d95405,c3857f98,hp1,sm42187998 controlli=1291 desync=2
+23:40:00.449 Stato f=1800 fx=1800 sc=scene_level_dice_palace_domino rng=653ccefe p1=4245ff27,c06be48c,hp1,sm3eb66666 p2=c3976ac2,c3857f99,hp1,sm4225fff8 controlli=1301 desync=2
+23:40:10.407 Stato f=2400 fx=2400 sc=scene_level_dice_palace_domino rng=4ca39e66 p1=c3a36ada,c37846b8,hp1,sm4108cccb p2=c3de9166,c3857f99,hp0,sm42480000 controlli=1311 desync=2
+23:40:14.298 Messaggio 6 (41B) stato=InGame
+23:40:14.298 Barriera dati seq=44 hash=a2bb8129 sc=scene_level_dice_palace_main link=True
+23:40:14.422 sceneLoaded scene_load_helper active=True running=False
+23:40:15.420 Reseed pre-Awake da AudioManagerComponent seq=44
+23:40:15.457 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:40:15.519 Messaggio 12 (4B) stato=InGame
+23:40:15.521 Barriera superata: scene_level_dice_palace_main seq=44
+23:40:16.640 Caricamento completato: scene_level_dice_palace_main epoch=44 frame=65
+23:40:25.487 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=0cfab854 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=1324 desync=2
+23:40:27.408 Messaggio 6 (42B) stato=InGame
+23:40:27.408 Barriera dati seq=45 hash=a2bb8129 sc=scene_level_dice_palace_booze link=True
+23:40:27.524 sceneLoaded scene_load_helper active=True running=False
+23:40:28.339 Reseed pre-Awake da AudioManagerComponent seq=45
+23:40:28.368 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:40:28.450 Messaggio 12 (4B) stato=InGame
+23:40:28.452 Barriera superata: scene_level_dice_palace_booze seq=45
+23:40:29.764 Caricamento completato: scene_level_dice_palace_booze epoch=45 frame=77
+23:40:38.412 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=2f363b2d p1=c3886aad,c2ac8ba2,hp3,sm40ee0000 p2=c39a9c7b,c373508c,hp1,sm40943331 controlli=1335 desync=2
+23:40:48.351 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=caed04ec p1=c3785561,c39c7f99,hp1,sm41cf8000 p2=c3a24009,c3848a3d,hp1,sm4136666b controlli=1345 desync=2
+23:40:50.554 Barriera dati seq=46 hash=b00f7e16 sc=scene_level_dice_palace_main link=True
+23:40:50.563 Messaggio 6 (41B) stato=InGame
+23:40:50.681 sceneLoaded scene_load_helper active=True running=False
+23:40:51.630 Reseed pre-Awake da AudioManagerComponent seq=46
+23:40:51.659 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:40:51.782 Messaggio 12 (4B) stato=InGame
+23:40:51.784 Barriera superata: scene_level_dice_palace_main seq=46
+23:40:52.901 Caricamento completato: scene_level_dice_palace_main epoch=46 frame=65
+23:41:01.764 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=55c58962 p1=4284fffc,c33dac54,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=1357 desync=2
+23:41:08.986 Barriera dati seq=47 hash=b00f7e16 sc=scene_level_dice_palace_chips link=True
+23:41:08.995 Messaggio 6 (42B) stato=InGame
+23:41:09.104 sceneLoaded scene_load_helper active=True running=False
+23:41:10.072 Reseed pre-Awake da AudioManagerComponent seq=47
+23:41:10.103 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:41:10.202 Messaggio 12 (4B) stato=InGame
+23:41:10.204 Barriera superata: scene_level_dice_palace_chips seq=47
+23:41:11.521 Caricamento completato: scene_level_dice_palace_chips epoch=47 frame=77
+23:41:20.168 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=1bc496e2 p1=c351aab0,c388ff99,hp2,sm409f9997 p2=c3890008,c388ff99,hp3,sm4088cccb controlli=1374 desync=2
+23:41:30.108 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=f87911e4 p1=c1700039,c2139d4e,hp2,sm414d333b p2=c3fb3ffd,c388ff99,hp2,sm410e7fff controlli=1384 desync=2
+23:41:40.048 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=63044e63 p1=439c8004,c388ff98,hp2,sm41b4f9a8 p2=43b17ff8,c388ff98,hp2,sm4199e671 controlli=1394 desync=2
+23:41:49.987 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=e9672a1c p1=c217ffe0,c3653115,hp1,sm41edf9b0 p2=c3db5556,c388ff99,hp1,sm41dfb9ae controlli=1404 desync=2
+23:41:54.311 Barriera dati seq=48 hash=2e381cff sc=scene_level_dice_palace_main link=True
+23:41:54.318 Messaggio 6 (41B) stato=InGame
+23:41:54.433 sceneLoaded scene_load_helper active=True running=False
+23:41:55.384 Reseed pre-Awake da AudioManagerComponent seq=48
+23:41:55.413 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:41:55.637 Messaggio 12 (4B) stato=InGame
+23:41:55.639 Barriera superata: scene_level_dice_palace_main seq=48
+23:41:56.771 Caricamento completato: scene_level_dice_palace_main epoch=48 frame=65
+23:42:05.616 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=7040a159 p1=c3d7d552,c396ff99,hp1,sm41f0d34a p2=43ad554d,c396ff98,hp1,sm41e1267b controlli=1418 desync=2
+23:42:14.793 Barriera dati seq=49 hash=2e381cff sc=scene_level_dice_palace_rabbit link=True
+23:42:14.796 Messaggio 6 (43B) stato=InGame
+23:42:14.909 sceneLoaded scene_load_helper active=True running=False
+23:42:15.690 Reseed pre-Awake da AudioManagerComponent seq=49
+23:42:15.722 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:42:15.805 Messaggio 12 (4B) stato=InGame
+23:42:15.807 Barriera superata: scene_level_dice_palace_rabbit seq=49
+23:42:17.121 Caricamento completato: scene_level_dice_palace_rabbit epoch=49 frame=77
+23:42:25.769 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=1f40328a p1=c2b1555b,42d1e0a3,hp1,sm423e29a5 p2=c2dd5571,42d1e0a3,hp1,sm422f6008 controlli=1437 desync=2
+23:42:35.709 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=95bf6c0a p1=c33c0013,43222f2e,hp1,sm00000000 p2=c3472abb,c396ff99,hp1,sm42480000 controlli=1447 desync=2
+23:42:45.650 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=e583d79a p1=c3a8eaac,c28794b0,hp1,sm41190000 p2=c2e85570,c396ff98,hp1,sm42480000 controlli=1457 desync=2
+23:42:50.538 Barriera dati seq=50 hash=38ed1b94 sc=scene_level_dice_palace_main link=True
+23:42:50.553 Messaggio 6 (41B) stato=InGame
+23:42:50.662 sceneLoaded scene_load_helper active=True running=False
+23:42:51.613 Reseed pre-Awake da AudioManagerComponent seq=50
+23:42:51.644 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:42:51.730 Messaggio 12 (4B) stato=InGame
+23:42:51.733 Barriera superata: scene_level_dice_palace_main seq=50
+23:42:52.854 Caricamento completato: scene_level_dice_palace_main epoch=50 frame=65
+23:43:01.699 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=1af88f67 p1=c3af0000,c396ff99,hp3,sm00000000 p2=43847ffb,c396ff98,hp3,sm00000000 controlli=1471 desync=2
+23:43:06.271 Barriera dati seq=51 hash=38ed1b94 sc=scene_level_dice_palace_booze link=True
+23:43:06.275 Messaggio 6 (42B) stato=InGame
+23:43:06.390 sceneLoaded scene_load_helper active=True running=False
+23:43:07.213 Reseed pre-Awake da AudioManagerComponent seq=51
+23:43:07.241 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:43:07.315 Messaggio 12 (4B) stato=InGame
+23:43:07.317 Barriera superata: scene_level_dice_palace_booze seq=51
+23:43:08.631 Caricamento completato: scene_level_dice_palace_booze epoch=51 frame=77
+23:43:17.277 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=b38bb118 p1=c3851559,c39c7f99,hp2,sm41080000 p2=c3b8eaac,c39c7f99,hp2,sm40b0b330 controlli=1485 desync=2
+23:43:27.222 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=0be79de4 p1=c38e0001,c39c7f99,hp1,sm419ad33d p2=c3fe5551,c39c7f99,hp2,sm41612671 controlli=1495 desync=2
+23:43:37.162 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=6281073e p1=c3c31552,c39c7f99,hp1,sm41c14cdc p2=c3f15554,c39c7f99,hp1,sm41f99340 controlli=1505 desync=2
+23:43:47.101 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=c3046d75 p1=c1f6aaa6,c379789c,hp1,sm421909a0 p2=c404eaaa,c33e1482,hp1,sm423f2660 controlli=1515 desync=2
+23:43:57.067 Stato f=3000 fx=3000 sc=scene_level_dice_palace_booze rng=072163cb p1=422aaaaf,c39c7f98,hp1,sm42480000 p2=c39faab0,c39c7f99,hp1,sm42480000 controlli=1525 desync=2
+23:44:05.479 Barriera dati seq=52 hash=319d6943 sc=scene_level_dice_palace_main link=True
+23:44:05.502 Messaggio 6 (41B) stato=InGame
+23:44:05.619 sceneLoaded scene_load_helper active=True running=False
+23:44:06.585 Reseed pre-Awake da AudioManagerComponent seq=52
+23:44:06.615 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:44:06.691 Messaggio 12 (4B) stato=InGame
+23:44:06.692 Barriera superata: scene_level_dice_palace_main seq=52
+23:44:07.810 Caricamento completato: scene_level_dice_palace_main epoch=52 frame=65
+23:44:16.705 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=8329198e p1=c3af0000,c396ff99,hp1,sm42480000 p2=c3c22aae,c396ff99,hp1,sm42480000 controlli=1543 desync=2
+23:44:21.277 Barriera dati seq=53 hash=319d6943 sc=scene_level_dice_palace_chips link=True
+23:44:21.291 Messaggio 6 (42B) stato=InGame
+23:44:21.395 sceneLoaded scene_load_helper active=True running=False
+23:44:22.377 Reseed pre-Awake da AudioManagerComponent seq=53
+23:44:22.406 sceneLoaded scene_level_dice_palace_chips active=True running=False
+23:44:22.484 Messaggio 12 (4B) stato=InGame
+23:44:22.486 Barriera superata: scene_level_dice_palace_chips seq=53
+23:44:23.800 Caricamento completato: scene_level_dice_palace_chips epoch=53 frame=77
+23:44:32.448 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=bd4c1190 p1=c3dffffc,c388ff99,hp1,sm3f08cccc p2=c3eb0000,c388ff99,hp1,sm42480000 controlli=1557 desync=2
+23:44:42.389 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=6c9b447e p1=42695579,c28b8ec7,hp1,sm411cc001 p2=c3300008,c32e4093,hp1,sm42480000 controlli=1567 desync=2
+23:44:52.328 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=748addf0 p1=43158009,c388ff98,hp1,sm4192c670 p2=43e26aa1,c388ff98,hp1,sm42480000 controlli=1577 desync=2
+23:45:02.319 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=0ec84b1a p1=438c155b,c388ff98,hp1,sm41c78011 p2=438caaa8,c11d8a2e,hp0,sm42480000 controlli=1587 desync=2
+23:45:03.980 Barriera dati seq=54 hash=f5951d80 sc=scene_level_dice_palace_main link=True
+23:45:03.995 Messaggio 6 (41B) stato=InGame
+23:45:04.104 sceneLoaded scene_load_helper active=True running=False
+23:45:05.087 Reseed pre-Awake da AudioManagerComponent seq=54
+23:45:05.116 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:45:05.187 Messaggio 12 (4B) stato=InGame
+23:45:05.189 Barriera superata: scene_level_dice_palace_main seq=54
+23:45:06.311 Caricamento completato: scene_level_dice_palace_main epoch=54 frame=65
+23:45:15.157 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=3442eb19 p1=c38a4003,c396ff99,hp2,sm41c78011 p2=c3eb0000,c3938000,hp0,sm42480000 controlli=1598 desync=2
+23:45:17.078 Barriera dati seq=55 hash=f5951d80 sc=scene_level_dice_palace_cigar link=True
+23:45:17.092 Messaggio 6 (42B) stato=InGame
+23:45:17.196 sceneLoaded scene_load_helper active=True running=False
+23:45:18.096 Reseed pre-Awake da AudioManagerComponent seq=55
+23:45:18.127 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:45:18.194 Messaggio 12 (4B) stato=InGame
+23:45:18.196 Barriera superata: scene_level_dice_palace_cigar seq=55
+23:45:19.662 Caricamento completato: scene_level_dice_palace_cigar epoch=55 frame=86
+23:45:28.161 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=36bc1cf1 p1=4280aabd,c19bd5eb,hp1,sm42018008 p2=c3f50000,c2c80000,hp0,sm42480000 controlli=1609 desync=2
+23:45:38.101 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=bc931217 p1=440ca000,c2ff948e,hp1,sm4247a008 p2=c3f50000,c2c80000,hp0,sm42480000 controlli=1619 desync=2
+23:45:41.086 Barriera dati seq=56 hash=e6a2f747 sc=scene_level_dice_palace_main link=True
+23:45:41.091 Messaggio 6 (41B) stato=InGame
+23:45:41.213 sceneLoaded scene_load_helper active=True running=False
+23:45:42.179 Reseed pre-Awake da AudioManagerComponent seq=56
+23:45:42.209 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:45:42.271 Messaggio 12 (4B) stato=InGame
+23:45:42.273 Barriera superata: scene_level_dice_palace_main seq=56
+23:45:43.391 Caricamento completato: scene_level_dice_palace_main epoch=56 frame=65
+23:45:52.237 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=29acd2bc p1=c411b553,c396ff9a,hp3,sm00000000 p2=c4200000,c396ff9a,hp3,sm00000000 controlli=1631 desync=2
+23:46:02.175 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=d33c0996 p1=42795563,c396ff98,hp3,sm00000000 p2=c3cdaaa5,c396ff99,hp3,sm00000000 controlli=1641 desync=2
+23:46:12.115 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=8eb0c307 p1=40a555b4,c396ff98,hp3,sm00000000 p2=c3906aaa,c396ff99,hp3,sm00000000 controlli=1651 desync=2
+23:46:12.712 Barriera dati seq=57 hash=e6a2f747 sc=scene_level_dice_palace_cigar link=True
+23:46:12.720 Messaggio 6 (42B) stato=InGame
+23:46:12.829 sceneLoaded scene_load_helper active=True running=False
+23:46:13.728 Reseed pre-Awake da AudioManagerComponent seq=57
+23:46:13.757 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:46:13.854 Messaggio 12 (4B) stato=InGame
+23:46:13.856 Barriera superata: scene_level_dice_palace_cigar seq=57
+23:46:15.324 Caricamento completato: scene_level_dice_palace_cigar epoch=57 frame=86
+23:46:23.823 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=0117ff80 p1=c3b42aa8,c2fff380,hp2,sm41108000 p2=c3b46ab5,c2fff380,hp2,sm40d78000 controlli=1661 desync=2
+23:46:28.344 Barriera dati seq=58 hash=145d103c sc=scene_level_dice_palace_main link=True
+23:46:28.347 Messaggio 6 (41B) stato=InGame
+23:46:28.468 sceneLoaded scene_load_helper active=True running=False
+23:46:29.434 Reseed pre-Awake da AudioManagerComponent seq=58
+23:46:29.464 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:46:29.531 Messaggio 12 (4B) stato=InGame
+23:46:29.533 Barriera superata: scene_level_dice_palace_main seq=58
+23:46:30.661 Caricamento completato: scene_level_dice_palace_main epoch=58 frame=65
+23:46:39.505 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=649a78d8 p1=c4200000,c396ff9a,hp3,sm00000000 p2=42baffe5,c2a4af6c,hp3,sm00000000 controlli=1675 desync=2
+23:46:46.745 Barriera dati seq=59 hash=145d103c sc=scene_level_dice_palace_cigar link=True
+23:46:46.748 Messaggio 6 (42B) stato=InGame
+23:46:46.865 sceneLoaded scene_load_helper active=True running=False
+23:46:47.748 Reseed pre-Awake da AudioManagerComponent seq=59
+23:46:47.780 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+23:46:47.873 Messaggio 12 (4B) stato=InGame
+23:46:47.875 Barriera superata: scene_level_dice_palace_cigar seq=59
+23:46:49.340 Caricamento completato: scene_level_dice_palace_cigar epoch=59 frame=86
+23:46:57.839 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=86bd8e55 p1=c383eaae,43089a2c,hp3,sm41080000 p2=c3f91556,c2fff37f,hp3,sm40831998 controlli=1692 desync=2
+23:47:07.780 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=d1e45da5 p1=437c0003,c2182fb2,hp3,sm41c38000 p2=43ac2aa5,4315435e,hp3,sm413c199f controlli=1702 desync=2
+23:47:17.719 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=c776f16b p1=c3cd6aa6,c2fff37e,hp3,sm421d4000 p2=c408caaa,c2fff37e,hp3,sm419879a4 controlli=1712 desync=2
+23:47:27.678 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=0fe49227 p1=43bf5554,c2ff948e,hp3,sm42480000 p2=44071554,c2ff948e,hp3,sm41d45346 controlli=1722 desync=2
+23:47:37.619 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=42390524 p1=c3c4bffc,c2fff37e,hp2,sm42480000 p2=c389955b,43182a2c,hp2,sm42178670 controlli=1732 desync=2
+23:47:45.051 Barriera dati seq=60 hash=784eb1b6 sc=scene_level_dice_palace_main link=True
+23:47:45.054 Messaggio 6 (41B) stato=InGame
+23:47:45.172 sceneLoaded scene_load_helper active=True running=False
+23:47:46.119 Reseed pre-Awake da AudioManagerComponent seq=60
+23:47:46.149 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:47:46.240 Messaggio 12 (4B) stato=InGame
+23:47:46.242 Barriera superata: scene_level_dice_palace_main seq=60
+23:47:47.364 Caricamento completato: scene_level_dice_palace_main epoch=60 frame=65
+23:47:56.209 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=abbfe9d0 p1=c3af0000,c396ff99,hp2,sm42480000 p2=431ed549,c396ff98,hp2,sm42200670 controlli=1749 desync=2
+23:48:06.157 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=90bde165 p1=c3af0000,c396ff99,hp2,sm42480000 p2=c1e80066,c396ff98,hp2,sm42200670 controlli=1759 desync=2
+23:48:16.110 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=e01c63e8 p1=c3af0000,c396ff99,hp2,sm42480000 p2=c276aadf,c396ff98,hp2,sm42200670 controlli=1769 desync=2
+23:48:26.052 Stato f=2400 fx=2400 sc=scene_level_dice_palace_main rng=37d3a98b p1=c3af0000,c396ff99,hp3,sm42480000 p2=419fff98,c396ff98,hp3,sm42200670 controlli=1779 desync=2
+23:48:29.944 Barriera dati seq=61 hash=784eb1b6 sc=scene_level_dice_palace_domino link=True
+23:48:29.949 Messaggio 6 (43B) stato=InGame
+23:48:30.063 sceneLoaded scene_load_helper active=True running=False
+23:48:30.916 Reseed pre-Awake da AudioManagerComponent seq=61
+23:48:30.946 sceneLoaded scene_level_dice_palace_domino active=True running=False
+23:48:31.025 Messaggio 12 (4B) stato=InGame
+23:48:31.027 Barriera superata: scene_level_dice_palace_domino seq=61
+23:48:32.345 Caricamento completato: scene_level_dice_palace_domino epoch=61 frame=77
+23:48:41.000 Stato f=600 fx=600 sc=scene_level_dice_palace_domino rng=5a0cce1d p1=c2abaab5,c3857f98,hp3,sm3f88cccd p2=410d53e0,c3857f98,hp3,sm4230699a controlli=1792 desync=2
+23:48:50.942 Stato f=1200 fx=1200 sc=scene_level_dice_palace_domino rng=9c027bed p1=c35d2aa1,c3857f99,hp2,sm411f999b p2=417ffe34,c01ad188,hp3,sm00000000 controlli=1802 desync=2
+23:49:00.994 Stato f=1800 fx=1800 sc=scene_level_dice_palace_domino rng=be8014fe p1=4242aa6a,c3857f98,hp2,sm41a6b9a6 p2=428154fa,c3857f98,hp3,sm40f51994 controlli=1812 desync=2
+23:49:11.131 Stato f=2400 fx=2400 sc=scene_level_dice_palace_domino rng=76ad2697 p1=c312002f,c3857f98,hp2,sm41f96018 p2=c300d590,c3857f98,hp3,sm4185f33b controlli=1822 desync=2
+23:49:21.079 Stato f=3000 fx=3000 sc=scene_level_dice_palace_domino rng=5614b70a p1=c2da001f,c3857f98,hp2,sm42143334 p2=c0956033,c3857f98,hp3,sm41add9a7 controlli=1832 desync=2
+23:49:22.802 Barriera dati seq=62 hash=d4a6f9c0 sc=scene_level_dice_palace_main link=True
+23:49:22.809 Messaggio 6 (41B) stato=InGame
+23:49:22.922 sceneLoaded scene_load_helper active=True running=False
+23:49:23.872 Reseed pre-Awake da AudioManagerComponent seq=62
+23:49:23.901 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:49:24.009 Messaggio 12 (4B) stato=InGame
+23:49:24.011 Barriera superata: scene_level_dice_palace_main seq=62
+23:49:25.129 Caricamento completato: scene_level_dice_palace_main epoch=62 frame=65
+23:49:34.037 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=75867fd4 p1=c3af0000,c396ff99,hp2,sm42143334 p2=41e154ee,43024fdb,hp3,sm41add9a7 controlli=1843 desync=2
+23:49:43.977 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=eefcbe2e p1=c3af0000,c396ff99,hp2,sm42143334 p2=c2fe001b,c396ff98,hp3,sm41add9a7 controlli=1853 desync=2
+23:49:53.161 Barriera dati seq=63 hash=d4a6f9c0 sc=scene_level_dice_palace_roulette link=True
+23:49:53.171 Messaggio 6 (45B) stato=InGame
+23:49:53.279 sceneLoaded scene_load_helper active=True running=False
+23:49:54.065 Reseed pre-Awake da AudioManagerComponent seq=63
+23:49:54.094 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+23:49:54.150 Messaggio 12 (4B) stato=InGame
+23:49:54.152 Barriera superata: scene_level_dice_palace_roulette seq=63
+23:49:55.467 Caricamento completato: scene_level_dice_palace_roulette epoch=63 frame=77
+23:50:04.126 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=2cc12536 p1=c402b556,c385ff9a,hp3,sm4223dff8 p2=c270aad1,c385ff99,hp3,sm41d8600e controlli=1872 desync=2
+23:50:14.073 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=bed4f7cb p1=430c2a95,41d0051a,hp2,sm42455cb2 p2=438d19b7,c207a94b,hp1,sm42259007 controlli=1882 desync=2
+23:50:24.134 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=54342ab7 p1=c3d04014,c385ff9a,hp2,sm4041cccb p2=c3ebe64f,c385ff9a,hp1,sm42479007 controlli=1892 desync=2
+23:50:27.131 DESYNC (Soft) epoch=63 frame=1980
+  locale: f=1980 fx=1980 sc=scene_level_dice_palace_roulette rng=5df37d85 p1=40f54ef4,431df0e9,hp2,sm40bc1996 p2=c3befba8,431dcc71,hp1,sm42480000
+  remoto: f=1980 fx=1980 sc=scene_level_dice_palace_roulette rng=5df37d85 p1=40f54ef4,431df0e9,hp2,sm40b66663 p2=c3befba8,431dcc71,hp1,sm42480000
+23:50:27.149 Correzione sincronizzazione 3 su scene_level_dice_palace_roulette frame=1982
+23:50:34.074 Stato f=2400 fx=2400 sc=scene_level_dice_palace_roulette rng=4937c23b p1=43145529,41d0051a,hp2,sm412dd99d p2=43de199f,438c1373,hp1,sm42480000 controlli=1902 desync=3
+23:50:35.083 DESYNC (Soft) epoch=63 frame=2460
+  locale: f=2460 fx=2460 sc=scene_level_dice_palace_roulette rng=6231c8ce p1=42c6aa52,4355356a,hp2,sm41394005 p2=43c599a1,41d00516,hp1,sm42480000
+  remoto: f=2460 fx=2460 sc=scene_level_dice_palace_roulette rng=6231c8ce p1=42c6aa52,4355356a,hp2,sm4136666b p2=43c599a1,41d00516,hp1,sm42480000
+23:50:35.102 Correzione sincronizzazione 4 su scene_level_dice_palace_roulette frame=2462
+23:50:41.047 DESYNC (Soft) epoch=63 frame=2820
+  locale: f=2820 fx=2820 sc=scene_level_dice_palace_roulette rng=f9320104 p1=c3235576,c385ff9a,hp2,sm417da675 p2=c321776c,c385ff9a,hp1,sm42480000
+  remoto: f=2820 fx=2820 sc=scene_level_dice_palace_roulette rng=91b3018c p1=c3235576,c385ff9a,hp2,sm417da675 p2=c3112216,c385ff99,hp1,sm42480000
+23:50:41.065 Correzione sincronizzazione 5 su scene_level_dice_palace_roulette frame=2822
+23:50:42.043 DESYNC (Soft) epoch=63 frame=2880
+  locale: f=2880 fx=2880 sc=scene_level_dice_palace_roulette rng=263814cd p1=c3ed8011,c385ff9a,hp2,sm417da675 p2=c321776c,c385ff9a,hp1,sm42480000
+  remoto: f=2880 fx=2880 sc=scene_level_dice_palace_roulette rng=66fad897 p1=c3ed8011,c385ff9a,hp2,sm417da675 p2=c3112216,c385ff99,hp1,sm42480000
+23:50:42.061 Correzione sincronizzazione 6 su scene_level_dice_palace_roulette frame=2882
+23:50:43.037 DESYNC (Soft) epoch=63 frame=2940
+  locale: f=2940 fx=2940 sc=scene_level_dice_palace_roulette rng=b3b6494d p1=c22355c7,c385ff99,hp2,sm417da675 p2=c34a4cc3,c385ff9a,hp1,sm42480000
+  remoto: f=2940 fx=2940 sc=scene_level_dice_palace_roulette rng=32482b14 p1=c22355c7,c385ff99,hp2,sm417da675 p2=c339f76d,c385ff9a,hp1,sm42480000
+23:50:43.054 Correzione sincronizzazione 7 su scene_level_dice_palace_roulette frame=2942
+23:50:44.015 Stato f=3000 fx=3000 sc=scene_level_dice_palace_roulette rng=e597f218 p1=c4264000,c385ff9a,hp2,sm417da675 p2=c34a4cc3,c385ff9a,hp1,sm42480000 controlli=1912 desync=7
+23:50:44.031 DESYNC (Soft) epoch=63 frame=3000
+  locale: f=3000 fx=3000 sc=scene_level_dice_palace_roulette rng=e597f218 p1=c4264000,c385ff9a,hp2,sm417da675 p2=c34a4cc3,c385ff9a,hp1,sm42480000
+  remoto: f=3000 fx=3000 sc=scene_level_dice_palace_roulette rng=029d85bd p1=c4264000,c385ff9a,hp2,sm417da675 p2=c339f76d,c385ff9a,hp1,sm42480000
+23:50:44.049 Correzione sincronizzazione 8 su scene_level_dice_palace_main frame=3002
+23:50:45.025 DESYNC (Soft) epoch=63 frame=3060
+  locale: f=3060 fx=3060 sc=scene_level_dice_palace_roulette rng=4723d473 p1=c38beaa3,c385ff9a,hp2,sm417da675 p2=c2afeed7,c385ff99,hp1,sm42480000
+  remoto: f=3060 fx=3060 sc=scene_level_dice_palace_roulette rng=01e92fd5 p1=c38beaa3,c385ff9a,hp2,sm417da675 p2=c28f442d,c385ff99,hp1,sm42480000
+23:50:45.043 Correzione sincronizzazione 9 su scene_level_dice_palace_main frame=3062
+23:50:46.019 DESYNC (Soft) epoch=63 frame=3120
+  locale: f=3120 fx=3120 sc=scene_level_dice_palace_roulette rng=9c0d1ef7 p1=c38beaa3,c385ff9a,hp2,sm417da675 p2=c2afeed7,c385ff99,hp1,sm42480000
+  remoto: f=3120 fx=3120 sc=scene_level_dice_palace_roulette rng=b58ecc03 p1=c38beaa3,c385ff9a,hp2,sm417da675 p2=c28f442d,c385ff99,hp1,sm42480000
+23:50:46.037 Correzione sincronizzazione 10 su scene_level_dice_palace_main frame=3122
+23:50:46.500 Barriera dati seq=64 hash=7baca3d7 sc=scene_level_dice_palace_main link=True
+23:50:47.536 Messaggio 6 (41B) stato=InGame
+23:50:47.648 sceneLoaded scene_load_helper active=True running=False
+23:50:48.601 Reseed pre-Awake da AudioManagerComponent seq=64
+23:50:48.632 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:50:48.742 Messaggio 12 (4B) stato=InGame
+23:50:48.744 Barriera superata: scene_level_dice_palace_main seq=64
+23:50:49.861 Caricamento completato: scene_level_dice_palace_main epoch=64 frame=65
+23:50:58.721 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=58a9035e p1=c3af0000,c396ff99,hp2,sm417da675 p2=41e154ee,c396ff98,hp1,sm42480000 controlli=1924 desync=10
+23:51:01.966 Barriera dati seq=65 hash=7baca3d7 sc=scene_level_dice_palace_flying_memory link=True
+23:51:01.981 Messaggio 6 (50B) stato=InGame
+23:51:02.084 sceneLoaded scene_load_helper active=True running=False
+23:51:02.672 Reseed pre-Awake da AudioManagerComponent seq=65
+23:51:02.701 sceneLoaded scene_level_dice_palace_flying_memory active=True running=False
+23:51:02.778 Messaggio 12 (4B) stato=InGame
+23:51:02.780 Barriera superata: scene_level_dice_palace_flying_memory seq=65
+23:51:04.089 Caricamento completato: scene_level_dice_palace_flying_memory epoch=65 frame=77
+23:51:12.745 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_memory rng=2a43d0ac p1=c3dd52b2,430acd8d,hp2,sm417da675 p2=42d4b082,c36c80a1,hp1,sm42480000 controlli=1937 desync=10
+23:51:22.686 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_memory rng=0d3823a1 p1=c318e1e0,c3a42b5a,hp2,sm417da675 p2=43a3d5e8,42c70b48,hp1,sm42480000 controlli=1947 desync=10
+23:51:32.648 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_memory rng=624d7787 p1=c3c6c2cb,c28fe746,hp1,sm4190d33a p2=3e2a9f90,42d5aaae,hp1,sm42480000 controlli=1957 desync=10
+23:51:42.592 Stato f=2400 fx=2400 sc=scene_level_dice_palace_flying_memory rng=f281f969 p1=c2eeaabc,c38aaaa6,hp1,sm41b2d33a p2=43595fc8,42a4e9f7,hp1,sm3fe00000 controlli=1967 desync=10
+23:51:52.561 Stato f=3000 fx=3000 sc=scene_level_dice_palace_flying_memory rng=89c58bdc p1=c3a171c8,c3009222,hp1,sm41b2d33a p2=43147fe5,436cd4f8,hp1,sm3fe00000 controlli=1977 desync=10
+23:52:02.504 Stato f=3600 fx=3600 sc=scene_level_dice_palace_flying_memory rng=e02b6650 p1=c3e8554d,42ba3226,hp1,sm41b2d33a p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=1987 desync=10
+23:52:12.452 Stato f=4200 fx=4200 sc=scene_level_dice_palace_flying_memory rng=a03c641d p1=43e867d8,c31d301c,hp1,sm41b2d33a p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=1997 desync=10
+23:52:22.401 Stato f=4800 fx=4800 sc=scene_level_dice_palace_flying_memory rng=86295dc7 p1=43de3e8a,433e05be,hp1,sm41b2d33a p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=2007 desync=10
+23:52:32.340 Stato f=5400 fx=5400 sc=scene_level_dice_palace_flying_memory rng=2bbb40dd p1=42e1b822,430109c2,hp1,sm41b2d33a p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=2017 desync=10
+23:52:42.279 Stato f=6000 fx=6000 sc=scene_level_dice_palace_flying_memory rng=40bee93d p1=4407f82b,41303f94,hp1,sm4109a674 p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=2027 desync=10
+23:52:52.233 Stato f=6600 fx=6600 sc=scene_level_dice_palace_flying_memory rng=af3abe34 p1=431eadcd,c2f3681b,hp1,sm4119a674 p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=2037 desync=10
+23:53:02.173 Stato f=7200 fx=7200 sc=scene_level_dice_palace_flying_memory rng=39afa668 p1=c385e467,c2babe4c,hp1,sm4129a674 p2=423cdae6,4393692a,hp0,sm3fe00000 controlli=2047 desync=10
+23:53:08.616 Barriera dati seq=66 hash=902cce0c sc=scene_level_dice_palace_main link=True
+23:53:08.631 Messaggio 6 (41B) stato=InGame
+23:53:08.745 sceneLoaded scene_load_helper active=True running=False
+23:53:09.718 Reseed pre-Awake da AudioManagerComponent seq=66
+23:53:09.747 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:53:09.802 Messaggio 12 (4B) stato=InGame
+23:53:09.804 Barriera superata: scene_level_dice_palace_main seq=66
+23:53:10.934 Caricamento completato: scene_level_dice_palace_main epoch=66 frame=65
+23:53:19.780 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=8afa2963 p1=c4200000,c396ff9a,hp3,sm00000000 p2=429a553b,c396ff98,hp3,sm00000000 controlli=2063 desync=10
+23:53:26.223 Barriera dati seq=67 hash=902cce0c sc=scene_level_dice_palace_booze link=True
+23:53:26.239 Messaggio 6 (42B) stato=InGame
+23:53:26.344 sceneLoaded scene_load_helper active=True running=False
+23:53:27.149 Reseed pre-Awake da AudioManagerComponent seq=67
+23:53:27.177 sceneLoaded scene_level_dice_palace_booze active=True running=False
+23:53:27.320 Messaggio 12 (4B) stato=InGame
+23:53:27.322 Barriera superata: scene_level_dice_palace_booze seq=67
+23:53:28.637 Caricamento completato: scene_level_dice_palace_booze epoch=67 frame=77
+23:53:37.291 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=16ee266f p1=c2aa0004,c38a3c4e,hp3,sm40d27ffb p2=c31c000b,c35f40dc,hp4,sm41080000 controlli=2079 desync=10
+23:53:47.235 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=bd17a377 p1=c31d0001,c39c7f99,hp3,sm4185d9a2 p2=c4019553,c39c7f9a,hp2,sm41d8c000 controlli=2089 desync=10
+23:53:57.176 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=cbfbf925 p1=c314d556,c39c7f98,hp3,sm41d5a67a p2=c3ac153e,c25277de,hp2,sm422c2000 controlli=2099 desync=10
+23:54:07.116 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=d41b7744 p1=c2d80001,c2ea1ce4,hp3,sm41fef9b3 p2=c404fff2,c39c7f9a,hp2,sm42480000 controlli=2109 desync=10
+23:54:09.450 Barriera dati seq=68 hash=ff36db6f sc=scene_level_dice_palace_main link=True
+23:54:09.459 Messaggio 6 (41B) stato=InGame
+23:54:09.576 sceneLoaded scene_load_helper active=True running=False
+23:54:10.529 Reseed pre-Awake da AudioManagerComponent seq=68
+23:54:10.559 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:54:10.648 Messaggio 12 (4B) stato=InGame
+23:54:10.650 Barriera superata: scene_level_dice_palace_main seq=68
+23:54:11.767 Caricamento completato: scene_level_dice_palace_main epoch=68 frame=65
+23:54:20.652 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=37a1c12e p1=c3af0000,c396ff99,hp3,sm41fef9b3 p2=4289ffe7,42d66416,hp2,sm42480000 controlli=2121 desync=10
+23:54:30.591 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=9baf4b91 p1=c3af0000,c396ff99,hp3,sm41fef9b3 p2=4289ffe7,c396ff98,hp2,sm42480000 controlli=2131 desync=10
+23:54:32.479 Barriera dati seq=69 hash=ff36db6f sc=scene_level_dice_palace_rabbit link=True
+23:54:32.490 Messaggio 6 (43B) stato=InGame
+23:54:32.598 sceneLoaded scene_load_helper active=True running=False
+23:54:33.400 Reseed pre-Awake da AudioManagerComponent seq=69
+23:54:33.429 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:54:33.502 Messaggio 12 (4B) stato=InGame
+23:54:33.504 Barriera superata: scene_level_dice_palace_rabbit seq=69
+23:54:34.817 Caricamento completato: scene_level_dice_palace_rabbit epoch=69 frame=77
+23:54:43.465 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=74bd458b p1=c38a4003,c281e000,hp3,sm42217cda p2=429a553c,c396ff98,hp2,sm42480000 controlli=2142 desync=10
+23:54:53.450 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=5be9655c p1=c265558d,43638c61,hp3,sm42480000 p2=c2af0017,43638c61,hp2,sm42480000 controlli=2152 desync=10
+23:55:02.412 DESYNC (Hard) epoch=69 frame=1740
+  locale: f=1740 fx=1740 sc=scene_level_dice_palace_rabbit rng=38c0e4ac p1=c355d574,43146d60,hp3,sm417d8000 p2=c3430022,c358350f,hp2,sm42480000
+  remoto: f=1740 fx=1740 sc=scene_level_dice_palace_rabbit rng=d7f44f48 p1=c373001f,430002c5,hp2,sm40bb0000 p2=c3430022,c396ff99,hp2,sm42480000
+23:55:02.430 Correzione sincronizzazione 11 su scene_level_dice_palace_rabbit frame=1742
+23:55:03.390 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=099a9399 p1=c345801e,c281e000,hp3,sm41830000 p2=c3430022,c1f2cb14,hp2,sm42480000 controlli=2162 desync=11
+23:55:03.406 DESYNC (Hard) epoch=69 frame=1800
+  locale: f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=099a9399 p1=c345801e,c281e000,hp3,sm41830000 p2=c3430022,c1f2cb14,hp2,sm42480000
+  remoto: f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=564e1528 p1=c375001e,c281e000,hp2,sm41874000 p2=c36caacd,c30fd0d2,hp1,sm42480000
+23:55:03.424 Correzione sincronizzazione 12 su scene_level_dice_palace_rabbit frame=1802
+23:55:04.400 DESYNC (Hard) epoch=69 frame=1860
+  locale: f=1860 fx=1860 sc=scene_level_dice_palace_rabbit rng=fe81cf12 p1=c37eaacb,c27da945,hp3,sm418b8000 p2=c3430022,4194b962,hp2,sm42480000
+  remoto: f=1860 fx=1860 sc=scene_level_dice_palace_rabbit rng=1c30b806 p1=c3971563,c27da945,hp2,sm41874000 p2=c3728022,4163fd2c,hp1,sm42480000
+23:55:04.400 Desync persistente: ricarico la scena scene_level_dice_palace_rabbit epoch=69
+23:55:04.798 Barriera dati seq=70 hash=d0180a95 sc=scene_level_dice_palace_rabbit link=True
+23:55:04.829 Messaggio 6 (43B) stato=InGame
+23:55:04.936 Reseed pre-Awake da AudioManagerComponent seq=70
+23:55:04.968 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+23:55:04.982 Messaggio 12 (4B) stato=InGame
+23:55:04.984 Barriera superata: scene_level_dice_palace_rabbit seq=70
+23:55:06.126 Caricamento completato: scene_level_dice_palace_rabbit epoch=70 frame=66
+23:55:14.972 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=b3a98362 p1=c3821559,c281e000,hp3,sm4214bcda p2=c348800f,c281e000,hp2,sm42480000 controlli=2173 desync=13
+23:55:24.913 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=30bb7f8c p1=c2a355a6,c2862b5f,hp2,sm42480000 p2=c2dfab14,c2862b5f,hp1,sm42480000 controlli=2183 desync=13
+23:55:34.853 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=8d1ee510 p1=c38f9574,c281e000,hp2,sm40cc0000 p2=c35b55a7,42405603,hp1,sm00000000 controlli=2193 desync=13
+23:55:44.794 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=0665e3e4 p1=c36e0046,c281e000,hp1,sm41a18000 p2=c3548064,c281e000,hp1,sm419a199d controlli=2203 desync=13
+23:55:54.602 Barriera dati seq=71 hash=544340d8 sc=scene_level_dice_palace_main link=True
+23:55:54.612 Messaggio 6 (41B) stato=InGame
+23:55:54.731 sceneLoaded scene_load_helper active=True running=False
+23:55:55.698 Reseed pre-Awake da AudioManagerComponent seq=71
+23:55:55.733 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:55:55.791 Messaggio 12 (4B) stato=InGame
+23:55:55.793 Barriera superata: scene_level_dice_palace_main seq=71
+23:55:56.916 Caricamento completato: scene_level_dice_palace_main epoch=71 frame=65
+23:56:05.760 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=ccdfd728 p1=c3af0000,c396ff99,hp1,sm41d48000 p2=41e154ee,c2c3780c,hp1,sm41af79a0 controlli=2222 desync=13
+23:56:12.319 Barriera dati seq=72 hash=544340d8 sc=scene_level_dice_palace_roulette link=True
+23:56:12.326 Messaggio 6 (45B) stato=InGame
+23:56:12.439 sceneLoaded scene_load_helper active=True running=False
+23:56:13.209 Reseed pre-Awake da AudioManagerComponent seq=72
+23:56:13.239 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+23:56:13.320 Messaggio 12 (4B) stato=InGame
+23:56:13.322 Barriera superata: scene_level_dice_palace_roulette seq=72
+23:56:14.637 Caricamento completato: scene_level_dice_palace_roulette epoch=72 frame=77
+23:56:23.285 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=75e100ff p1=c310555c,43131d77,hp1,sm41f6a66a p2=c39210b7,c385ff9a,hp2,sm41e3e66d controlli=2238 desync=13
+23:56:25.289 DESYNC (Soft) epoch=72 frame=720
+  locale: f=720 fx=720 sc=scene_level_dice_palace_roulette rng=98591049 p1=4325fffa,41608e81,hp1,sm42010668 p2=c3c9154a,c385ff9a,hp1,sm4202f336
+  remoto: f=720 fx=720 sc=scene_level_dice_palace_roulette rng=98591049 p1=4325fffa,41608e81,hp1,sm4201bcce p2=c3c9154a,c385ff9a,hp1,sm4202f336
+23:56:25.305 Correzione sincronizzazione 13 su scene_level_dice_palace_roulette frame=722
+23:56:33.225 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=c3ad02e9 p1=439d2ab2,c314e3ce,hp0,sm42076ffe p2=4312556c,c385ff98,hp1,sm42161336 controlli=2248 desync=14
+23:56:43.165 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=5b9912f4 p1=439d2ab2,c314e3ce,hp0,sm42076ffe p2=43bb8004,41d0051a,hp1,sm4242b336 controlli=2258 desync=14
+23:56:53.110 Stato f=2400 fx=2400 sc=scene_level_dice_palace_roulette rng=a8f64c2f p1=439d2ab2,c314e3ce,hp0,sm42076ffe p2=4404e006,c385ff98,hp1,sm42480000 controlli=2268 desync=14
+23:57:01.853 Barriera dati seq=73 hash=2288e089 sc=scene_level_dice_palace_main link=True
+23:57:01.856 Messaggio 6 (41B) stato=InGame
+23:57:01.978 sceneLoaded scene_load_helper active=True running=False
+23:57:02.942 Reseed pre-Awake da AudioManagerComponent seq=73
+23:57:02.973 sceneLoaded scene_level_dice_palace_main active=True running=False
+23:57:03.052 Messaggio 12 (4B) stato=InGame
+23:57:03.054 Barriera superata: scene_level_dice_palace_main seq=73
+23:57:04.172 Caricamento completato: scene_level_dice_palace_main epoch=73 frame=65
+23:57:13.018 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=f58aeaaa p1=c3af0000,c3938000,hp0,sm42076ffe p2=c14aab7d,c384471e,hp1,sm42480000 controlli=2286 desync=14
+23:57:22.977 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=e5965011 p1=c3af0000,c3938000,hp0,sm42076ffe p2=c2dd556f,c396ff98,hp1,sm42480000 controlli=2296 desync=14
+23:57:32.916 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=3178fe4c p1=c3af0000,c3938000,hp0,sm42076ffe p2=c29c001b,c396ff98,hp1,sm42480000 controlli=2306 desync=14
+23:57:42.857 Stato f=2400 fx=2400 sc=scene_level_dice_palace_main rng=9c33c30b p1=c3af0000,c3938000,hp0,sm42076ffe p2=4347aaa0,c396ff98,hp1,sm42480000 controlli=2316 desync=14
+23:57:52.983 Stato f=3000 fx=3000 sc=scene_level_dice_palace_main rng=e00fefe0 p1=c3af0000,c3938000,hp0,sm42076ffe p2=c2bcaac5,c396ff98,hp1,sm42480000 controlli=2326 desync=14
+23:58:02.924 Stato f=3600 fx=3600 sc=scene_level_dice_palace_main rng=c77c9116 p1=c3af0000,c3938000,hp0,sm42076ffe p2=42baffe7,c396ff98,hp1,sm42480000 controlli=2336 desync=14
+23:58:12.865 Stato f=4200 fx=4200 sc=scene_level_dice_palace_main rng=50170276 p1=c3af0000,c3938000,hp0,sm42076ffe p2=42aaaa92,c2ea40c0,hp1,sm42480000 controlli=2346 desync=14
+23:58:22.817 Stato f=4800 fx=4800 sc=scene_level_dice_palace_main rng=2a701802 p1=c3af0000,c3938000,hp0,sm42076ffe p2=42aaaa92,c396ff98,hp1,sm42480000 controlli=2356 desync=14
+23:58:32.757 Stato f=5400 fx=5400 sc=scene_level_dice_palace_main rng=d0910de7 p1=c3af0000,c3938000,hp0,sm42076ffe p2=4326fff4,c396ff98,hp1,sm42480000 controlli=2366 desync=14
+23:58:42.697 Stato f=6000 fx=6000 sc=scene_level_dice_palace_main rng=9a09e26d p1=c3af0000,c3938000,hp0,sm42076ffe p2=4316aa9e,c396ff98,hp1,sm42480000 controlli=2376 desync=14
+23:58:52.637 Stato f=6600 fx=6600 sc=scene_level_dice_palace_main rng=4cde4b32 p1=c3af0000,c3938000,hp0,sm42076ffe p2=4316aa9e,c396ff98,hp1,sm42480000 controlli=2386 desync=14
+23:59:02.586 Stato f=7200 fx=7200 sc=scene_level_dice_palace_main rng=0e1fc599 p1=c3af0000,c3938000,hp0,sm42076ffe p2=c28baac6,c396ff98,hp1,sm42480000 controlli=2396 desync=14
+23:59:12.540 Stato f=7800 fx=7800 sc=scene_level_dice_palace_main rng=c6257e6d p1=c3af0000,c3938000,hp0,sm42076ffe p2=c3382ab9,c396ff99,hp1,sm42480000 controlli=2406 desync=14
+23:59:22.493 Stato f=8400 fx=8400 sc=scene_level_dice_palace_main rng=32f188aa p1=c3af0000,c3938000,hp0,sm42076ffe p2=c214aae0,c396ff98,hp1,sm42480000 controlli=2416 desync=14
+23:59:22.923 Barriera dati seq=74 hash=2288e089 sc=scene_level_dice_palace_eight_ball link=True
+23:59:22.932 Messaggio 6 (47B) stato=InGame
+23:59:23.044 sceneLoaded scene_load_helper active=True running=False
+23:59:23.868 Reseed pre-Awake da AudioManagerComponent seq=74
+23:59:23.904 sceneLoaded scene_level_dice_palace_eight_ball active=True running=False
+23:59:23.971 Messaggio 12 (4B) stato=InGame
+23:59:23.972 Barriera superata: scene_level_dice_palace_eight_ball seq=74
+23:59:25.299 Caricamento completato: scene_level_dice_palace_eight_ball epoch=74 frame=77
+23:59:33.965 Stato f=600 fx=600 sc=scene_level_dice_palace_eight_ball rng=3007f930 p1=c3af0000,c37f0000,hp0,sm42076ffe p2=c3b5eaaf,c3837f99,hp1,sm3f366666 controlli=2426 desync=14
+23:59:43.908 Stato f=1200 fx=1200 sc=scene_level_dice_palace_eight_ball rng=d6ff3cde p1=c3af0000,c37f0000,hp0,sm42076ffe p2=c3e6eaa7,c3837f99,hp1,sm410e7fff controlli=2436 desync=14
+23:59:53.853 Stato f=1800 fx=1800 sc=scene_level_dice_palace_eight_ball rng=e2220342 p1=c3af0000,c37f0000,hp0,sm42076ffe p2=43b2155a,c3837f98,hp1,sm415b733d controlli=2446 desync=14
+00:00:03.830 Stato f=2400 fx=2400 sc=scene_level_dice_palace_eight_ball rng=70d6c231 p1=c3af0000,c37f0000,hp0,sm42076ffe p2=43adfffe,c3837f98,hp1,sm419b533e controlli=2456 desync=14
+00:00:13.800 Stato f=3000 fx=3000 sc=scene_level_dice_palace_eight_ball rng=e26316e1 p1=c3af0000,c37f0000,hp0,sm42076ffe p2=c2edaaab,c3837f98,hp1,sm41d5c013 controlli=2466 desync=14
+00:00:23.740 Stato f=3600 fx=3600 sc=scene_level_dice_palace_eight_ball rng=faa766ff p1=c3af0000,c37f0000,hp0,sm42076ffe p2=42735534,c3837f98,hp1,sm41f24017 controlli=2476 desync=14
+00:00:25.080 Barriera dati seq=75 hash=0ec0bddb sc=scene_level_dice_palace_main link=True
+00:00:25.090 Messaggio 6 (41B) stato=InGame
+00:00:25.202 sceneLoaded scene_load_helper active=True running=False
+00:00:26.170 Reseed pre-Awake da AudioManagerComponent seq=75
+00:00:26.200 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:00:26.288 Messaggio 12 (4B) stato=InGame
+00:00:26.290 Barriera superata: scene_level_dice_palace_main seq=75
+00:00:27.410 Caricamento completato: scene_level_dice_palace_main epoch=75 frame=65
+00:00:36.264 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=37b9164b p1=c3af0000,c3938000,hp0,sm42076ffe p2=c1a6ab14,c396ff98,hp1,sm41f24017 controlli=2487 desync=14
+00:00:46.214 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=964b3d21 p1=c3af0000,c3938000,hp0,sm42076ffe p2=c405d555,c30582ea,hp1,sm41f7f34b controlli=2497 desync=14
+00:00:51.696 Barriera dati seq=76 hash=a6e9ae42 sc=scene_level_dice_palace_main link=True
+00:00:51.701 Messaggio 6 (41B) stato=InGame
+00:00:51.816 Reseed pre-Awake da AudioManagerComponent seq=76
+00:00:51.847 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:00:51.852 Messaggio 12 (4B) stato=InGame
+00:00:51.854 Barriera superata: scene_level_dice_palace_main seq=76
+00:00:52.974 Caricamento completato: scene_level_dice_palace_main epoch=76 frame=65
+00:01:01.829 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=7a33f2de p1=c4077ffc,c396ff9a,hp3,sm00000000 p2=43847ffb,c396ff98,hp3,sm00000000 controlli=2512 desync=14
+00:01:11.724 Barriera dati seq=77 hash=a6e9ae42 sc=scene_level_dice_palace_cigar link=True
+00:01:11.742 Messaggio 6 (42B) stato=InGame
+00:01:11.852 sceneLoaded scene_load_helper active=True running=False
+00:01:12.754 Reseed pre-Awake da AudioManagerComponent seq=77
+00:01:12.784 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:01:12.886 Messaggio 12 (4B) stato=InGame
+00:01:12.888 Barriera superata: scene_level_dice_palace_cigar seq=77
+00:01:14.356 Caricamento completato: scene_level_dice_palace_cigar epoch=77 frame=86
+00:01:22.856 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=81390321 p1=c3a8aaac,c2da828b,hp3,sm40ff0000 p2=c4065552,c2fff37f,hp3,sm40dd199a controlli=2531 desync=14
+00:01:32.796 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=8cc20e71 p1=43821557,41f4f67c,hp3,sm41bf4000 p2=43ac4003,430c7fd0,hp2,sm41b28666 controlli=2541 desync=14
+00:01:42.736 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=cdc809e5 p1=c410d1c7,42d9b8ac,hp2,sm421b2000 p2=c3b7aaa9,c2fff380,hp2,sm42190333 controlli=2551 desync=14
+00:01:52.693 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=6a34c496 p1=43f5bffb,c1777682,hp2,sm42480000 p2=43f1aaa6,c2ff948e,hp1,sm42480000 controlli=2561 desync=14
+00:02:01.786 Barriera dati seq=78 hash=d6d859b9 sc=scene_level_dice_palace_main link=True
+00:02:01.798 Messaggio 6 (41B) stato=InGame
+00:02:01.910 sceneLoaded scene_load_helper active=True running=False
+00:02:02.882 Reseed pre-Awake da AudioManagerComponent seq=78
+00:02:02.911 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:02:02.983 Messaggio 12 (4B) stato=InGame
+00:02:02.986 Barriera superata: scene_level_dice_palace_main seq=78
+00:02:04.112 Caricamento completato: scene_level_dice_palace_main epoch=78 frame=65
+00:02:12.957 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=fe0b6861 p1=c3926aad,c396ff99,hp2,sm404c0000 p2=42735523,c2f80d6c,hp1,sm42480000 controlli=2580 desync=14
+00:02:22.167 Barriera dati seq=79 hash=d6d859b9 sc=scene_level_dice_palace_rabbit link=True
+00:02:22.170 Messaggio 6 (43B) stato=InGame
+00:02:22.284 sceneLoaded scene_load_helper active=True running=False
+00:02:23.070 Reseed pre-Awake da AudioManagerComponent seq=79
+00:02:23.100 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:02:23.201 Messaggio 12 (4B) stato=InGame
+00:02:23.203 Barriera superata: scene_level_dice_palace_rabbit seq=79
+00:02:24.522 Caricamento completato: scene_level_dice_palace_rabbit epoch=79 frame=77
+00:02:33.169 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=0353b99a p1=c39eaaac,c281e000,hp3,sm40aa0000 p2=c3715566,c281e000,hp2,sm3fb66667 controlli=2599 desync=14
+00:02:43.118 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=89ab3426 p1=c2935551,423d8b7a,hp3,sm4194c000 p2=c3e2d564,c396ff99,hp2,sm40bc1996 controlli=2609 desync=14
+00:02:44.127 DESYNC (Hard) epoch=79 frame=1260
+  locale: f=1260 fx=1260 sc=scene_level_dice_palace_rabbit rng=da555325 p1=c2935551,4321dbdf,hp2,sm41b28000 p2=c40e0008,c396ff9a,hp2,sm40bc1996
+  remoto: f=1260 fx=1260 sc=scene_level_dice_palace_rabbit rng=cce80a17 p1=c2935551,4321dbdf,hp3,sm42014000 p2=c40e0008,c396ff9a,hp2,sm40bc1996
+00:02:44.145 Correzione sincronizzazione 14 su scene_level_dice_palace_rabbit frame=1262
+00:02:45.121 DESYNC (Hard) epoch=79 frame=1320
+  locale: f=1320 fx=1320 sc=scene_level_dice_palace_rabbit rng=ce9d3d1c p1=c2f25551,431e0415,hp2,sm41bf4000 p2=c40a4ab4,c31f103a,hp1,sm40bc1996
+  remoto: f=1320 fx=1320 sc=scene_level_dice_palace_rabbit rng=b2ed1298 p1=c2935551,c281e4df,hp3,sm41bb0000 p2=c40a5c7b,c20f3616,hp1,sm40bc1996
+00:02:45.139 Correzione sincronizzazione 15 su scene_level_dice_palace_rabbit frame=1322
+00:02:46.115 DESYNC (Hard) epoch=79 frame=1380
+  locale: f=1380 fx=1380 sc=scene_level_dice_palace_rabbit rng=7273b087 p1=c35b2aac,c281e000,hp2,sm41cc0000 p2=c3ae8016,c1f2cb14,hp1,sm40bc1996
+  remoto: f=1380 fx=1380 sc=scene_level_dice_palace_rabbit rng=d449c797 p1=c32baaa9,c281e000,hp3,sm41cc0000 p2=c3ae8016,c1f2cb14,hp1,sm40bc1996
+00:02:46.115 Desync persistente: ricarico la scena scene_level_dice_palace_rabbit epoch=79
+00:02:46.512 Barriera dati seq=80 hash=4b467e92 sc=scene_level_dice_palace_rabbit link=True
+00:02:46.539 Messaggio 6 (43B) stato=InGame
+00:02:46.646 Reseed pre-Awake da AudioManagerComponent seq=80
+00:02:46.675 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:02:46.691 Messaggio 12 (4B) stato=InGame
+00:02:46.693 Barriera superata: scene_level_dice_palace_rabbit seq=80
+00:02:47.829 Caricamento completato: scene_level_dice_palace_rabbit epoch=80 frame=66
+00:02:56.658 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=df2dee14 p1=c373d55c,c281e000,hp3,sm40ff0000 p2=c3382ab9,c281e000,hp2,sm3fb66667 controlli=2622 desync=17
+00:03:02.638 DESYNC (Hard) epoch=80 frame=960
+  locale: f=960 fx=960 sc=scene_level_dice_palace_rabbit rng=d5f8b2d5 p1=c2935581,4294d6e2,hp2,sm41880000 p2=c404eab0,42aae600,hp1,sm40dd4ccd
+  remoto: f=960 fx=960 sc=scene_level_dice_palace_rabbit rng=4428c849 p1=c2a3aad6,42bbf5b6,hp3,sm41880000 p2=c4062ab0,428dd3c4,hp2,sm41875333
+00:03:02.656 Correzione sincronizzazione 16 su scene_level_dice_palace_rabbit frame=962
+00:03:03.631 DESYNC (Hard) epoch=80 frame=1020
+  locale: f=1020 fx=1020 sc=scene_level_dice_palace_rabbit rng=e707998e p1=c332556d,c282869e,hp2,sm41a18000 p2=c3ec6ab4,c396ff99,hp1,sm40dd4ccd
+  remoto: f=1020 fx=1020 sc=scene_level_dice_palace_rabbit rng=a9de3826 p1=c33a8019,c281e000,hp2,sm419d4000 p2=c4126ab2,c396ff9a,hp2,sm40dd4ccd
+00:03:03.649 Correzione sincronizzazione 17 su scene_level_dice_palace_rabbit frame=1022
+00:03:04.625 DESYNC (Hard) epoch=80 frame=1080
+  locale: f=1080 fx=1080 sc=scene_level_dice_palace_rabbit rng=eb5a29ba p1=c363556f,c281e000,hp2,sm41a18000 p2=c3cbc00c,c396ff99,hp1,sm40ee4ccd
+  remoto: f=1080 fx=1080 sc=scene_level_dice_palace_rabbit rng=eb5a29ba p1=c36b801b,c281e000,hp2,sm41a18000 p2=c402155a,c396ff9a,hp2,sm40ee4ccd
+00:03:04.625 Desync persistente: ricarico la scena scene_level_dice_palace_rabbit epoch=80
+00:03:05.023 Barriera dati seq=81 hash=ad19a270 sc=scene_level_dice_palace_rabbit link=True
+00:03:05.046 Messaggio 6 (43B) stato=InGame
+00:03:05.153 Reseed pre-Awake da AudioManagerComponent seq=81
+00:03:05.184 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:03:05.194 Messaggio 12 (4B) stato=InGame
+00:03:05.196 Barriera superata: scene_level_dice_palace_rabbit seq=81
+00:03:06.331 Caricamento completato: scene_level_dice_palace_rabbit epoch=81 frame=66
+00:03:15.162 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=49429f42 p1=c2b1555b,43168c64,hp3,sm40dd0000 p2=c235558f,c31c7a86,hp2,sm3f88cccd controlli=2640 desync=20
+00:03:25.103 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=373fd1a9 p1=c332556c,c281e000,hp2,sm41b28000 p2=c350802a,c281e000,hp1,sm4181e001 controlli=2650 desync=20
+00:03:35.043 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=34af6bd8 p1=c208ab74,42561c70,hp1,sm4216e000 p2=412aa6ac,c3072cfb,hp0,sm41a58006 controlli=2660 desync=20
+00:03:44.982 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=c2034d41 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm41d88006 controlli=2670 desync=20
+00:03:50.981 DESYNC (Soft) epoch=81 frame=2760
+  locale: f=2760 fx=2760 sc=scene_level_dice_palace_rabbit rng=1c6534a1 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm422fe003
+  remoto: f=2760 fx=2760 sc=scene_level_dice_palace_rabbit rng=d5f8d709 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm422dc003
+00:03:50.999 Correzione sincronizzazione 18 su scene_level_dice_palace_rabbit frame=2762
+00:03:51.975 DESYNC (Soft) epoch=81 frame=2820
+  locale: f=2820 fx=2820 sc=scene_level_dice_palace_rabbit rng=e1f24a72 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm422fe003
+  remoto: f=2820 fx=2820 sc=scene_level_dice_palace_rabbit rng=b0ed17c4 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm42320003
+00:03:51.992 Correzione sincronizzazione 19 su scene_level_dice_palace_rabbit frame=2822
+00:03:52.969 DESYNC (Soft) epoch=81 frame=2880
+  locale: f=2880 fx=2880 sc=scene_level_dice_palace_rabbit rng=913e70aa p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm42364003
+  remoto: f=2880 fx=2880 sc=scene_level_dice_palace_rabbit rng=4c047fc9 p1=c324d588,43c300a7,hp0,sm42480000 p2=c38a402d,c281e000,hp1,sm42364003
+00:03:52.986 Correzione sincronizzazione 20 su scene_level_dice_palace_rabbit frame=2882
+00:03:54.942 Stato f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=20f7089b p1=c324d588,43c300a7,hp0,sm42480000 p2=c32a55ad,c281e000,hp1,sm423a8003 controlli=2680 desync=23
+00:03:54.957 DESYNC (Soft) epoch=81 frame=3000
+  locale: f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=20f7089b p1=c324d588,43c300a7,hp0,sm42480000 p2=c32a55ad,c281e000,hp1,sm423a8003
+  remoto: f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=1ddadadb p1=c324d588,43c300a7,hp0,sm42480000 p2=c32a55ad,c281e000,hp1,sm423a8003
+00:03:54.974 Correzione sincronizzazione 21 su scene_level_dice_palace_main frame=3002
+00:03:56.945 DESYNC (Soft) epoch=81 frame=3120
+  locale: f=3120 fx=3120 sc=scene_level_dice_palace_rabbit rng=c39b6436 p1=c324d588,43c300a7,hp0,sm42480000 p2=c309ab01,c396ff98,hp1,sm423a8003
+  remoto: f=3120 fx=3120 sc=scene_level_dice_palace_rabbit rng=ac9b0c3b p1=c324d588,43c300a7,hp0,sm42480000 p2=c309ab01,c396ff98,hp1,sm423a8003
+00:03:56.963 Correzione sincronizzazione 22 su scene_level_dice_palace_main frame=3122
+00:03:57.060 Messaggio 6 (41B) stato=InGame
+00:03:58.064 Recupero barriera: libero in_cr per raggiungere il compagno (scene_level_dice_palace_main)
+00:03:58.198 Barriera dati seq=82 hash=de5c6e3b sc=scene_level_dice_palace_main link=True
+00:03:58.321 sceneLoaded scene_load_helper active=True running=False
+00:03:59.287 Reseed pre-Awake da AudioManagerComponent seq=82
+00:03:59.317 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:03:59.405 Messaggio 12 (4B) stato=InGame
+00:03:59.407 Barriera superata: scene_level_dice_palace_main seq=82
+00:04:00.528 Caricamento completato: scene_level_dice_palace_main epoch=82 frame=65
+00:04:07.120 Barriera dati seq=83 hash=de5c6e3b sc=scene_level_dice_palace_main link=True
+00:04:07.122 Messaggio 6 (41B) stato=InGame
+00:04:07.239 Reseed pre-Awake da AudioManagerComponent seq=83
+00:04:07.270 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:04:07.276 Messaggio 12 (4B) stato=InGame
+00:04:07.277 Barriera superata: scene_level_dice_palace_main seq=83
+00:04:08.397 Caricamento completato: scene_level_dice_palace_main epoch=83 frame=65
+00:04:17.245 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=673a18fd p1=c309aaad,c262355b,hp3,sm00000000 p2=c3dec001,c396ff99,hp3,sm00000000 controlli=2699 desync=25
+00:04:22.555 Barriera dati seq=84 hash=de5c6e3b sc=scene_level_dice_palace_cigar link=True
+00:04:22.564 Messaggio 6 (42B) stato=InGame
+00:04:22.672 sceneLoaded scene_load_helper active=True running=False
+00:04:23.575 Reseed pre-Awake da AudioManagerComponent seq=84
+00:04:23.604 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:04:23.694 Messaggio 12 (4B) stato=InGame
+00:04:23.696 Barriera superata: scene_level_dice_palace_cigar seq=84
+00:04:25.163 Caricamento completato: scene_level_dice_palace_cigar epoch=84 frame=86
+00:04:33.926 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=80b6c1ad p1=c3944000,c2fff37f,hp4,sm41190000 p2=c3ecbffd,c2fff380,hp3,sm40ee0000 controlli=2714 desync=25
+00:04:43.870 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=5860203b p1=43b72aac,c2ff948e,hp4,sm41b6c000 p2=43f9d551,c2ff948f,hp2,sm41a18000 controlli=2724 desync=25
+00:04:53.837 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=495092e6 p1=c3a8aaad,c2fff380,hp4,sm4216e000 p2=c4009551,c2fff37e,hp2,sm420e6000 controlli=2734 desync=25
+00:05:03.777 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=783e7153 p1=43bf5550,c2ff948e,hp4,sm00000000 p2=43cdaaab,c2ff948e,hp2,sm42416000 controlli=2744 desync=25
+00:05:13.720 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=302ab53b p1=43926aa9,c2ff948e,hp4,sm40880000 p2=43b11558,c2ff948e,hp2,sm42480000 controlli=2754 desync=25
+00:05:14.729 Barriera dati seq=85 hash=da3c1f16 sc=scene_level_dice_palace_main link=True
+00:05:14.742 Messaggio 6 (41B) stato=InGame
+00:05:14.852 sceneLoaded scene_load_helper active=True running=False
+00:05:15.803 Reseed pre-Awake da AudioManagerComponent seq=85
+00:05:15.833 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:05:15.943 Messaggio 12 (4B) stato=InGame
+00:05:15.945 Barriera superata: scene_level_dice_palace_main seq=85
+00:05:17.069 Caricamento completato: scene_level_dice_palace_main epoch=85 frame=65
+00:05:25.913 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=a86400c6 p1=c3af0000,c396ff99,hp4,sm40880000 p2=c3eb0000,c396ff99,hp2,sm42480000 controlli=2765 desync=25
+00:05:35.860 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=1a180b08 p1=c0e0005c,c396ff98,hp4,sm40880000 p2=c3eb0000,c396ff99,hp2,sm42480000 controlli=2775 desync=25
+00:05:43.083 Barriera dati seq=86 hash=da3c1f16 sc=scene_level_dice_palace_flying_horse link=True
+00:05:43.092 Messaggio 6 (49B) stato=InGame
+00:05:43.203 sceneLoaded scene_load_helper active=True running=False
+00:05:43.792 Reseed pre-Awake da AudioManagerComponent seq=86
+00:05:43.827 sceneLoaded scene_level_dice_palace_flying_horse active=True running=False
+00:05:43.904 Messaggio 12 (4B) stato=InGame
+00:05:43.906 Barriera superata: scene_level_dice_palace_flying_horse seq=86
+00:05:45.218 Caricamento completato: scene_level_dice_palace_flying_horse epoch=86 frame=77
+00:05:53.893 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_horse rng=19d0e5e7 p1=c3fd5554,4294999a,hp4,sm41640000 p2=c32caaae,42ddbbba,hp2,sm40100000 controlli=2792 desync=25
+00:06:03.834 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_horse rng=c2f7318c p1=4239b4da,432e4494,hp3,sm420d0000 p2=c24e429b,42c145b0,hp1,sm420f0000 controlli=2802 desync=25
+00:06:13.773 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_horse rng=2de1dc58 p1=c134b49f,43938002,hp3,sm42480000 p2=c2243eaa,42a94820,hp1,sm40100000 controlli=2812 desync=25
+00:06:22.851 Barriera dati seq=87 hash=b7f3c2f4 sc=scene_level_dice_palace_main link=True
+00:06:22.858 Messaggio 6 (41B) stato=InGame
+00:06:22.972 sceneLoaded scene_load_helper active=True running=False
+00:06:23.926 Reseed pre-Awake da AudioManagerComponent seq=87
+00:06:23.957 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:06:24.046 Messaggio 12 (4B) stato=InGame
+00:06:24.048 Barriera superata: scene_level_dice_palace_main seq=87
+00:06:25.169 Caricamento completato: scene_level_dice_palace_main epoch=87 frame=65
+00:06:34.014 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=aa4bf59b p1=42b5fffb,c396ff98,hp3,sm40a00000 p2=c3eb0000,c396ff99,hp1,sm41340000 controlli=2831 desync=25
+00:06:43.954 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=c85ac823 p1=433cffff,c396ff98,hp3,sm40a00000 p2=c3eb0000,c396ff99,hp1,sm41340000 controlli=2841 desync=25
+00:06:49.818 Barriera dati seq=88 hash=b7f3c2f4 sc=scene_level_dice_palace_roulette link=True
+00:06:49.823 Messaggio 6 (45B) stato=InGame
+00:06:49.936 sceneLoaded scene_load_helper active=True running=False
+00:06:50.743 Reseed pre-Awake da AudioManagerComponent seq=88
+00:06:50.774 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+00:06:50.833 Messaggio 12 (4B) stato=InGame
+00:06:50.835 Barriera superata: scene_level_dice_palace_roulette seq=88
+00:06:52.152 Caricamento completato: scene_level_dice_palace_roulette epoch=88 frame=77
+00:07:00.800 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=1d280e3a p1=c3afaab2,c385ff9a,hp3,sm413e8000 p2=c4000aaf,c385ff9a,hp1,sm4196f334 controlli=2856 desync=25
+00:07:10.740 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=dc27088a p1=c3547ffe,c385ff9a,hp3,sm41e30000 p2=4195549a,c385ff98,hp1,sm420f799a controlli=2866 desync=25
+00:07:20.684 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=34e21176 p1=42b3554d,c385ff99,hp3,sm422f2000 p2=42b8551f,c385ff99,hp1,sm42480000 controlli=2876 desync=25
+00:07:28.179 Barriera dati seq=89 hash=d68d0cd5 sc=scene_level_dice_palace_main link=True
+00:07:28.183 Messaggio 6 (41B) stato=InGame
+00:07:28.309 sceneLoaded scene_load_helper active=True running=False
+00:07:29.316 Reseed pre-Awake da AudioManagerComponent seq=89
+00:07:29.347 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:07:29.436 Messaggio 12 (4B) stato=InGame
+00:07:29.438 Barriera superata: scene_level_dice_palace_main seq=89
+00:07:30.563 Caricamento completato: scene_level_dice_palace_main epoch=89 frame=65
+00:07:39.407 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=b7ab161a p1=418bffe8,c396ff98,hp3,sm42336000 p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=2893 desync=25
+00:07:49.365 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=9bbaf922 p1=c0e0005c,c396ff98,hp3,sm42336000 p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=2903 desync=25
+00:07:59.398 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=33bcf0c1 p1=40a555b4,41a1151d,hp3,sm42336000 p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=2913 desync=25
+00:08:09.354 Stato f=2400 fx=2400 sc=scene_level_dice_palace_main rng=aabfbaa9 p1=4386c003,c396ff98,hp1,sm423d6000 p2=4152a989,c2fe39c4,hp0,sm42480000 controlli=2923 desync=25
+00:08:19.293 Stato f=3000 fx=3000 sc=scene_level_dice_palace_main rng=783915c0 p1=c2d1003d,c2fc00b1,hp0,sm42480000 p2=4152a989,c2fe39c4,hp0,sm42480000 controlli=2933 desync=25
+00:08:21.214 Barriera dati seq=90 hash=1337352b sc=scene_level_dice_palace_main link=True
+00:08:21.226 Messaggio 6 (41B) stato=InGame
+00:08:21.335 Reseed pre-Awake da AudioManagerComponent seq=90
+00:08:21.365 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:08:21.376 Messaggio 12 (4B) stato=InGame
+00:08:21.378 Barriera superata: scene_level_dice_palace_main seq=90
+00:08:22.504 Caricamento completato: scene_level_dice_palace_main epoch=90 frame=65
+00:08:31.349 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=c1fc2669 p1=c3af0000,c396ff99,hp3,sm00000000 p2=43602aa1,c396ff98,hp3,sm00000000 controlli=2944 desync=25
+00:08:41.291 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=832c1374 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3288004,c1ae30f6,hp3,sm00000000 controlli=2954 desync=25
+00:08:42.764 Barriera dati seq=91 hash=1337352b sc=scene_level_dice_palace_main link=True
+00:08:42.777 Messaggio 6 (41B) stato=InGame
+00:08:42.884 Reseed pre-Awake da AudioManagerComponent seq=91
+00:08:42.918 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:08:42.926 Messaggio 12 (4B) stato=InGame
+00:08:42.928 Barriera superata: scene_level_dice_palace_main seq=91
+00:08:44.048 Caricamento completato: scene_level_dice_palace_main epoch=91 frame=65
+00:08:52.916 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=80a568da p1=c3af0000,c396ff99,hp3,sm00000000 p2=c38d155d,c396ff99,hp3,sm00000000 controlli=2965 desync=25
+00:08:54.836 Barriera dati seq=92 hash=1337352b sc=scene_level_dice_palace_cigar link=True
+00:08:54.851 Messaggio 6 (42B) stato=InGame
+00:08:54.958 sceneLoaded scene_load_helper active=True running=False
+00:08:55.845 Reseed pre-Awake da AudioManagerComponent seq=92
+00:08:55.874 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:08:55.977 Messaggio 12 (4B) stato=InGame
+00:08:55.979 Barriera superata: scene_level_dice_palace_cigar seq=92
+00:08:57.448 Caricamento completato: scene_level_dice_palace_cigar epoch=92 frame=86
+00:09:05.947 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=7776c59a p1=c3b0d557,c2fff380,hp3,sm40ee0000 p2=c400a000,c2fff380,hp3,sm41080000 controlli=2976 desync=25
+00:09:15.893 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=ea8afd86 p1=43a6d55a,c2ff948f,hp3,sm41b28000 p2=436e555b,c2ff948e,hp2,sm41bf4000 controlli=2986 desync=25
+00:09:25.842 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=123bedd7 p1=c3b42aa8,c2fff37f,hp2,sm420e6000 p2=c3fa954f,c2fff37e,hp2,sm42190000 controlli=2996 desync=25
+00:09:35.782 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=0a5b79bc p1=43b7eaa7,c2ff948e,hp2,sm42480000 p2=43d1c003,c2ff948e,hp2,sm42480000 controlli=3006 desync=25
+00:09:45.289 Barriera dati seq=93 hash=acab9b75 sc=scene_level_dice_palace_main link=True
+00:09:45.299 Messaggio 6 (41B) stato=InGame
+00:09:45.424 sceneLoaded scene_load_helper active=True running=False
+00:09:46.390 Reseed pre-Awake da AudioManagerComponent seq=93
+00:09:46.421 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:09:46.506 Messaggio 12 (4B) stato=InGame
+00:09:46.507 Barriera superata: scene_level_dice_palace_main seq=93
+00:09:47.631 Caricamento completato: scene_level_dice_palace_main epoch=93 frame=65
+00:09:56.476 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=ddb7444f p1=c2d7aa87,c2e0a991,hp2,sm42480000 p2=4316aa9e,c396ff98,hp2,sm42480000 controlli=3025 desync=25
+00:10:05.686 Barriera dati seq=94 hash=acab9b75 sc=scene_level_dice_palace_rabbit link=True
+00:10:05.691 Messaggio 6 (43B) stato=InGame
+00:10:05.804 sceneLoaded scene_load_helper active=True running=False
+00:10:06.607 Reseed pre-Awake da AudioManagerComponent seq=94
+00:10:06.637 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:10:06.736 Messaggio 12 (4B) stato=InGame
+00:10:06.739 Barriera superata: scene_level_dice_palace_rabbit seq=94
+00:10:08.059 Caricamento completato: scene_level_dice_palace_rabbit epoch=94 frame=77
+00:10:17.009 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=9277cd02 p1=c3532ab0,c28a8eb2,hp3,sm00000000 p2=c350aaba,c28a8eb2,hp3,sm00000000 controlli=3044 desync=25
+00:10:26.950 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=8de08bb9 p1=c39beab5,c281e000,hp3,sm41768000 p2=c38e6abc,c260c389,hp3,sm411ee666 controlli=3054 desync=25
+00:10:36.891 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=e4147b9f p1=c35dd57f,c281e000,hp2,sm41e14000 p2=c373d58c,c281e000,hp2,sm41a47333 controlli=3064 desync=25
+00:10:46.837 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=1db96bf3 p1=c383401d,c281e000,hp1,sm422a0000 p2=c37d55a7,c281e000,hp2,sm422f599a controlli=3074 desync=25
+00:10:52.318 Barriera dati seq=95 hash=855edffa sc=scene_level_dice_palace_main link=True
+00:10:52.333 Messaggio 6 (41B) stato=InGame
+00:10:52.442 sceneLoaded scene_load_helper active=True running=False
+00:10:53.407 Reseed pre-Awake da AudioManagerComponent seq=95
+00:10:53.437 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:10:53.535 Messaggio 12 (4B) stato=InGame
+00:10:53.537 Barriera superata: scene_level_dice_palace_main seq=95
+00:10:54.657 Caricamento completato: scene_level_dice_palace_main epoch=95 frame=65
+00:11:03.502 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=70b229e8 p1=c3af0000,c396ff99,hp1,sm4234a000 p2=4252aa7a,c2893af6,hp2,sm4239f99a controlli=3089 desync=25
+00:11:13.442 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=13b468d5 p1=c3af0000,c396ff99,hp1,sm4234a000 p2=42115524,4297079f,hp2,sm4239f99a controlli=3099 desync=25
+00:11:18.643 Barriera dati seq=96 hash=855edffa sc=scene_level_dice_palace_eight_ball link=True
+00:11:18.651 Messaggio 6 (47B) stato=InGame
+00:11:18.763 sceneLoaded scene_load_helper active=True running=False
+00:11:19.573 Reseed pre-Awake da AudioManagerComponent seq=96
+00:11:19.604 sceneLoaded scene_level_dice_palace_eight_ball active=True running=False
+00:11:19.702 Messaggio 12 (4B) stato=InGame
+00:11:19.704 Barriera superata: scene_level_dice_palace_eight_ball seq=96
+00:11:21.030 Caricamento completato: scene_level_dice_palace_eight_ball epoch=96 frame=77
+00:11:29.678 Stato f=600 fx=600 sc=scene_level_dice_palace_eight_ball rng=2f284d94 p1=439fd554,c3837f98,hp2,sm42466ff6 p2=4361aa9d,c3837f98,hp2,sm42480000 controlli=3114 desync=25
+00:11:39.618 Stato f=1200 fx=1200 sc=scene_level_dice_palace_eight_ball rng=1f0fe577 p1=4396eaa9,c3837f98,hp1,sm3fcd3334 p2=43a1d550,418e617e,hp2,sm00000000 controlli=3124 desync=25
+00:11:49.571 Stato f=1800 fx=1800 sc=scene_level_dice_palace_eight_ball rng=8ab40c4b p1=c40f5558,c3837f9a,hp0,sm40d2e662 p2=43b99544,c29794d5,hp1,sm40b66663 controlli=3134 desync=25
+00:11:59.512 Stato f=2400 fx=2400 sc=scene_level_dice_palace_eight_ball rng=24c31486 p1=c40f5558,c3837f9a,hp0,sm40d2e662 p2=c3d74005,c303f3dc,hp1,sm415899a3 controlli=3144 desync=25
+00:12:09.452 Stato f=3000 fx=3000 sc=scene_level_dice_palace_eight_ball rng=39419ddb p1=c40f5558,c3837f9a,hp0,sm40d2e662 p2=c36a8023,c3837f99,hp1,sm41a6b9a6 controlli=3154 desync=25
+00:12:13.610 Barriera dati seq=97 hash=71499850 sc=scene_level_dice_palace_main link=True
+00:12:13.626 Messaggio 6 (41B) stato=InGame
+00:12:13.736 sceneLoaded scene_load_helper active=True running=False
+00:12:14.705 Reseed pre-Awake da AudioManagerComponent seq=97
+00:12:14.736 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:12:14.830 Messaggio 12 (4B) stato=InGame
+00:12:14.832 Barriera superata: scene_level_dice_palace_main seq=97
+00:12:15.953 Caricamento completato: scene_level_dice_palace_main epoch=97 frame=65
+00:12:24.798 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=3622f2f3 p1=c3af0000,c3938000,hp0,sm40d2e662 p2=42baffe7,c396ff98,hp1,sm41a6b9a6 controlli=3168 desync=25
+00:12:34.742 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=6c9ff574 p1=c3af0000,c3938000,hp0,sm40d2e662 p2=4231ffcf,c396ff98,hp1,sm41a6b9a6 controlli=3178 desync=25
+00:12:41.534 Barriera dati seq=98 hash=0d4b4817 sc=scene_level_dice_palace_main link=True
+00:12:41.550 Messaggio 6 (41B) stato=InGame
+00:12:41.659 Reseed pre-Awake da AudioManagerComponent seq=98
+00:12:41.691 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:12:41.700 Messaggio 12 (4B) stato=InGame
+00:12:41.702 Barriera superata: scene_level_dice_palace_main seq=98
+00:12:42.827 Caricamento completato: scene_level_dice_palace_main epoch=98 frame=65
+00:12:51.671 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=dedaa8cc p1=c4200000,c396ff9a,hp3,sm00000000 p2=4390bffa,c396ff98,hp3,sm00000000 controlli=3194 desync=25
+00:13:01.625 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=14e30c5e p1=c4200000,c396ff9a,hp3,sm00000000 p2=c270aaa1,c396ff98,hp3,sm00000000 controlli=3204 desync=25
+00:13:09.378 Barriera dati seq=99 hash=0d4b4817 sc=scene_level_dice_palace_main link=True
+00:13:09.382 Messaggio 6 (41B) stato=InGame
+00:13:09.499 Reseed pre-Awake da AudioManagerComponent seq=99
+00:13:09.529 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:13:09.533 Messaggio 12 (4B) stato=InGame
+00:13:09.535 Barriera superata: scene_level_dice_palace_main seq=99
+00:13:10.652 Caricamento completato: scene_level_dice_palace_main epoch=99 frame=65
+00:13:19.530 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=97e2de0e p1=42c90005,c396ff98,hp3,sm00000000 p2=c14aab7c,c396ff98,hp3,sm00000000 controlli=3221 desync=25
+00:13:21.451 Barriera dati seq=100 hash=0d4b4817 sc=scene_level_dice_palace_cigar link=True
+00:13:21.454 Messaggio 6 (42B) stato=InGame
+00:13:21.568 sceneLoaded scene_load_helper active=True running=False
+00:13:22.470 Reseed pre-Awake da AudioManagerComponent seq=100
+00:13:22.501 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:13:22.619 Messaggio 12 (4B) stato=InGame
+00:13:22.621 Barriera superata: scene_level_dice_palace_cigar seq=100
+00:13:24.087 Caricamento completato: scene_level_dice_palace_cigar epoch=100 frame=86
+00:13:32.586 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=c5f42f79 p1=c3a49556,c2fff380,hp3,sm40ff0000 p2=c3f91555,c2fff380,hp3,sm40ee0000 controlli=3232 desync=25
+00:13:42.525 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=3a575675 p1=43b31556,c2ff948e,hp3,sm41bf4000 p2=43a3fffd,c2ff948f,hp3,sm41bf4000 controlli=3242 desync=25
+00:13:52.466 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=d4f82fe7 p1=c3a8aaad,c2fff37e,hp3,sm42190000 p2=c3fa954f,c2fff380,hp3,sm42190000 controlli=3252 desync=25
+00:14:02.405 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=a340527c p1=439a9553,c2ff948e,hp3,sm42480000 p2=43f26aa8,c2ff948e,hp3,sm42480000 controlli=3262 desync=25
+00:14:12.062 Barriera dati seq=101 hash=fc848660 sc=scene_level_dice_palace_main link=True
+00:14:12.064 Messaggio 6 (41B) stato=InGame
+00:14:12.192 sceneLoaded scene_load_helper active=True running=False
+00:14:13.194 Reseed pre-Awake da AudioManagerComponent seq=101
+00:14:13.224 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:14:13.282 Messaggio 12 (4B) stato=InGame
+00:14:13.283 Barriera superata: scene_level_dice_palace_main seq=101
+00:14:14.408 Caricamento completato: scene_level_dice_palace_main epoch=101 frame=65
+00:14:23.260 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=a5b1324d p1=44200000,c396ff98,hp3,sm42480000 p2=4289ffe8,c396ff98,hp3,sm42480000 controlli=3281 desync=25
+00:14:33.201 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=ec8375cf p1=440b9552,c396ff98,hp3,sm42480000 p2=432f2a9f,c396ff98,hp3,sm42480000 controlli=3291 desync=25
+00:14:41.714 Barriera dati seq=102 hash=fc848660 sc=scene_level_dice_palace_rabbit link=True
+00:14:41.729 Messaggio 6 (43B) stato=InGame
+00:14:41.836 sceneLoaded scene_load_helper active=True running=False
+00:14:42.621 Reseed pre-Awake da AudioManagerComponent seq=102
+00:14:42.652 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:14:42.737 Messaggio 12 (4B) stato=InGame
+00:14:42.739 Barriera superata: scene_level_dice_palace_rabbit seq=102
+00:14:44.059 Caricamento completato: scene_level_dice_palace_rabbit epoch=102 frame=77
+00:14:52.705 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=43c34a2d p1=c3968002,c2862b5f,hp3,sm00000000 p2=c348800f,c27e20e3,hp3,sm00000000 controlli=3309 desync=25
+00:15:02.645 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=de0b4423 p1=c34ad56e,c28192f2,hp2,sm40ee0000 p2=c32aaac5,430b532e,hp2,sm412fd99a controlli=3319 desync=25
+00:15:12.585 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=b1b65c19 p1=c3876ace,c281e000,hp2,sm41b28000 p2=c36eaae1,c281e000,hp2,sm41caaccd controlli=3329 desync=25
+00:15:22.525 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=cbdcc73d p1=c384002b,c281e000,hp2,sm423ee000 p2=c367d59f,c281e000,hp2,sm421a7666 controlli=3339 desync=25
+00:15:28.523 Barriera dati seq=103 hash=89b0e32e sc=scene_level_dice_palace_main link=True
+00:15:28.540 Messaggio 6 (41B) stato=InGame
+00:15:28.652 sceneLoaded scene_load_helper active=True running=False
+00:15:29.669 Reseed pre-Awake da AudioManagerComponent seq=103
+00:15:29.704 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:15:29.725 Messaggio 12 (4B) stato=InGame
+00:15:29.727 Barriera superata: scene_level_dice_palace_main seq=103
+00:15:30.860 Caricamento completato: scene_level_dice_palace_main epoch=103 frame=65
+00:15:39.706 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=03ac405e p1=430c7fe6,c2ef98e9,hp2,sm42480000 p2=c3eb0000,c396ff99,hp2,sm42273666 controlli=3355 desync=25
+00:15:49.646 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=57b242c2 p1=43d06a8d,c396ff98,hp2,sm42480000 p2=c3eb0000,c396ff99,hp2,sm42273666 controlli=3365 desync=25
+00:15:51.533 Barriera dati seq=104 hash=89b0e32e sc=scene_level_dice_palace_flying_memory link=True
+00:15:51.536 Messaggio 6 (50B) stato=InGame
+00:15:51.651 sceneLoaded scene_load_helper active=True running=False
+00:15:52.245 Reseed pre-Awake da AudioManagerComponent seq=104
+00:15:52.274 sceneLoaded scene_level_dice_palace_flying_memory active=True running=False
+00:15:52.339 Messaggio 12 (4B) stato=InGame
+00:15:52.341 Barriera superata: scene_level_dice_palace_flying_memory seq=104
+00:15:53.653 Caricamento completato: scene_level_dice_palace_flying_memory epoch=104 frame=77
+00:16:02.301 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_memory rng=7ca742a6 p1=c371c38e,c0886705,hp2,sm00000000 p2=424153e3,c303ccca,hp2,sm42273666 controlli=3376 desync=25
+00:16:12.263 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_memory rng=79640046 p1=c40fa33e,429bea06,hp2,sm40c80000 p2=c3ddb8bd,c2ade5f9,hp2,sm42363666 controlli=3386 desync=25
+00:16:22.210 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_memory rng=8ad59bcb p1=c407bbea,c3a0f4db,hp2,sm40c80000 p2=4365690c,4355a8f3,hp2,sm42363666 controlli=3396 desync=25
+00:16:32.149 Stato f=2400 fx=2400 sc=scene_level_dice_palace_flying_memory rng=9e12f6c9 p1=43b378c6,c28db7c8,hp1,sm40c80000 p2=c368916a,4388d913,hp2,sm42363666 controlli=3406 desync=25
+00:16:42.096 Stato f=3000 fx=3000 sc=scene_level_dice_palace_flying_memory rng=d06d4d03 p1=c40e8793,c2767b80,hp1,sm41280000 p2=c3918828,4363063b,hp2,sm421f3666 controlli=3416 desync=25
+00:16:52.045 Stato f=3600 fx=3600 sc=scene_level_dice_palace_flying_memory rng=33a0b78f p1=42e62e24,c18e2947,hp1,sm41580000 p2=c3a9d010,c355f3fa,hp2,sm422a3666 controlli=3426 desync=25
+00:17:01.985 Stato f=4200 fx=4200 sc=scene_level_dice_palace_flying_memory rng=5497a4e4 p1=c2d9fe26,c3505280,hp1,sm417c0000 p2=c40ebaef,42c47ffd,hp2,sm42433666 controlli=3436 desync=25
+00:17:11.926 Stato f=4800 fx=4800 sc=scene_level_dice_palace_flying_memory rng=d76d4fdc p1=c399ea31,431997e3,hp1,sm41980000 p2=415009c3,c3472f21,hp2,sm00000000 controlli=3446 desync=25
+00:17:21.866 Stato f=5400 fx=5400 sc=scene_level_dice_palace_flying_memory rng=98aff3ad p1=c40b9fff,4291767b,hp1,sm41ba0000 p2=c4035550,4388a856,hp2,sm3fa00000 controlli=3456 desync=25
+00:17:31.805 Stato f=6000 fx=6000 sc=scene_level_dice_palace_flying_memory rng=b06b0bb1 p1=440d2bd1,c3429e7b,hp1,sm41c70000 p2=c3b33cd6,4353f5e5,hp1,sm40980000 controlli=3466 desync=25
+00:17:41.754 Stato f=6600 fx=6600 sc=scene_level_dice_palace_flying_memory rng=6c1312bf p1=43c5573f,c315aada,hp1,sm41c90000 p2=c383d00a,438a74a5,hp1,sm40f00000 controlli=3476 desync=25
+00:17:51.700 Stato f=7200 fx=7200 sc=scene_level_dice_palace_flying_memory rng=91683877 p1=c3457924,c3915f9a,hp1,sm41d10000 p2=41da7f59,43618400,hp1,sm41680000 controlli=3486 desync=25
+00:18:01.643 Stato f=7800 fx=7800 sc=scene_level_dice_palace_flying_memory rng=68a5f157 p1=c0e46b11,c39126c9,hp1,sm41fb0000 p2=4315bd20,c0f71d18,hp1,sm418c0000 controlli=3496 desync=25
+00:18:11.589 Stato f=8400 fx=8400 sc=scene_level_dice_palace_flying_memory rng=88e12c36 p1=40a6aea5,4393ab5a,hp1,sm420c8000 p2=c3b20773,4393ab5a,hp1,sm419e0000 controlli=3506 desync=25
+00:18:21.529 Stato f=9000 fx=9000 sc=scene_level_dice_palace_flying_memory rng=032d2d62 p1=c404c002,42a75556,hp1,sm421d8000 p2=c3948002,41d2aab6,hp1,sm41c20000 controlli=3516 desync=25
+00:18:23.168 Barriera dati seq=105 hash=ff459b5f sc=scene_level_dice_palace_main link=True
+00:18:23.176 Messaggio 6 (41B) stato=InGame
+00:18:23.294 sceneLoaded scene_load_helper active=True running=False
+00:18:24.249 Reseed pre-Awake da AudioManagerComponent seq=105
+00:18:24.279 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:18:24.369 Messaggio 12 (4B) stato=InGame
+00:18:24.371 Barriera superata: scene_level_dice_palace_main seq=105
+00:18:25.492 Caricamento completato: scene_level_dice_palace_main epoch=105 frame=65
+00:18:34.336 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=8ec8fec1 p1=c3bf5554,c396ff99,hp1,sm421d8000 p2=c09001c4,c396ff98,hp1,sm41c20000 controlli=3527 desync=25
+00:18:44.277 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=ad9a04f3 p1=c3bf5554,c396ff99,hp0,sm421d8000 p2=c3f42ab1,c396ff99,hp1,sm4215d32c controlli=3537 desync=25
+00:18:54.217 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=5bdaf750 p1=c3bf5554,c396ff99,hp0,sm421d8000 p2=424fffc4,c2f7980a,hp0,sm4229165a controlli=3547 desync=25
+00:18:57.248 Barriera dati seq=106 hash=f6df4eb6 sc=scene_level_dice_palace_main link=True
+00:18:57.249 Messaggio 6 (41B) stato=InGame
+00:18:57.369 Reseed pre-Awake da AudioManagerComponent seq=106
+00:18:57.403 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:18:57.407 Messaggio 12 (4B) stato=InGame
+00:18:57.409 Barriera superata: scene_level_dice_palace_main seq=106
+00:18:58.538 Caricamento completato: scene_level_dice_palace_main epoch=106 frame=65
+00:19:07.381 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=47a03b6c p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3ba0004,c396ff99,hp3,sm00000000 controlli=3560 desync=25
+00:19:17.325 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=0c3d0c6a p1=c3af0000,c396ff99,hp4,sm00000000 p2=c2dd556f,c396ff98,hp4,sm00000000 controlli=3570 desync=25
+00:19:17.920 Barriera dati seq=107 hash=f6df4eb6 sc=scene_level_dice_palace_chips link=True
+00:19:17.923 Messaggio 6 (42B) stato=InGame
+00:19:18.038 sceneLoaded scene_load_helper active=True running=False
+00:19:19.004 Reseed pre-Awake da AudioManagerComponent seq=107
+00:19:19.035 sceneLoaded scene_level_dice_palace_chips active=True running=False
+00:19:19.120 Messaggio 12 (4B) stato=InGame
+00:19:19.121 Barriera superata: scene_level_dice_palace_chips seq=107
+00:19:20.437 Caricamento completato: scene_level_dice_palace_chips epoch=107 frame=77
+00:19:29.085 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=4b40541b p1=c3af0000,c388ff99,hp4,sm4088cccb p2=c3ef1555,c388ff99,hp4,sm3e366666 controlli=3580 desync=25
+00:19:39.025 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=430a5863 p1=c328d568,c388ff99,hp3,sm41115999 p2=c3b52ab2,c388ff99,hp3,sm4041cccb controlli=3590 desync=25
+00:19:48.970 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=2f22c8cd p1=4361d54c,c388ff98,hp3,sm418a39a2 p2=43899557,c388ff98,hp3,sm4136666b controlli=3600 desync=25
+00:19:58.910 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=851380dc p1=c2dcaabc,c388ff98,hp3,sm41cd3345 p2=c3b18004,c388ff99,hp3,sm419e2cd8 controlli=3610 desync=25
+00:20:08.863 Stato f=3000 fx=3000 sc=scene_level_dice_palace_chips rng=99d9e7b0 p1=41eeaa66,c359d5c2,hp3,sm4201acd8 p2=439dfff8,c388ff98,hp3,sm41cea012 controlli=3620 desync=25
+00:20:11.364 Messaggio 6 (41B) stato=InGame
+00:20:11.364 Barriera dati seq=108 hash=7da11df9 sc=scene_level_dice_palace_main link=True
+00:20:11.487 sceneLoaded scene_load_helper active=True running=False
+00:20:12.457 Reseed pre-Awake da AudioManagerComponent seq=108
+00:20:12.488 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:20:12.574 Messaggio 12 (4B) stato=InGame
+00:20:12.576 Barriera superata: scene_level_dice_palace_main seq=108
+00:20:13.700 Caricamento completato: scene_level_dice_palace_main epoch=108 frame=65
+00:20:22.546 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=0dcf60ac p1=c3af0000,c396ff99,hp3,sm4201acd8 p2=42aaaa91,c396ff98,hp3,sm41cea012 controlli=3632 desync=25
+00:20:32.486 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=1888aba9 p1=c3af0000,c396ff99,hp3,sm4201acd8 p2=42aaaa92,c396ff98,hp3,sm41cea012 controlli=3642 desync=25
+00:20:42.426 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=f6b5fb7e p1=c3af0000,c396ff99,hp4,sm4201acd8 p2=c31faab8,c396ff98,hp4,sm41cea012 controlli=3652 desync=25
+00:20:46.981 Barriera dati seq=109 hash=7da11df9 sc=scene_level_dice_palace_rabbit link=True
+00:20:46.984 Messaggio 6 (43B) stato=InGame
+00:20:47.101 sceneLoaded scene_load_helper active=True running=False
+00:20:47.885 Reseed pre-Awake da AudioManagerComponent seq=109
+00:20:47.916 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:20:48.019 Messaggio 12 (4B) stato=InGame
+00:20:48.021 Barriera superata: scene_level_dice_palace_rabbit seq=109
+00:20:49.339 Caricamento completato: scene_level_dice_palace_rabbit epoch=109 frame=77
+00:20:57.994 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=0e3e060d p1=c3d6955b,c28152e7,hp4,sm421f6cd8 p2=c4106005,c2c7c773,hp4,sm4203a9a3 controlli=3666 desync=25
+00:21:02.980 DESYNC (Hard) epoch=109 frame=900
+  locale: f=900 fx=900 sc=scene_level_dice_palace_rabbit rng=f3f8e1a4 p1=c319d56e,c2835b34,hp3,sm4236ccd8 p2=c27c0067,42aad792,hp4,sm424309a3
+  remoto: f=900 fx=900 sc=scene_level_dice_palace_rabbit rng=38253a75 p1=c319d56e,c281e000,hp3,sm4236ccd8 p2=c2dd0035,c281e000,hp3,sm421f49a3
+00:21:02.997 Correzione sincronizzazione 23 su scene_level_dice_palace_rabbit frame=902
+00:21:03.974 DESYNC (Hard) epoch=109 frame=960
+  locale: f=960 fx=960 sc=scene_level_dice_palace_rabbit rng=e6924497 p1=c37bd572,c281e000,hp3,sm4236ccd8 p2=c300556e,c396ff98,hp4,sm424529a3
+  remoto: f=960 fx=960 sc=scene_level_dice_palace_rabbit rng=efb5481e p1=c37bd572,c281e000,hp3,sm4236ccd8 p2=c32fd571,c281e000,hp3,sm424529a3
+00:21:03.991 Correzione sincronizzazione 24 su scene_level_dice_palace_rabbit frame=962
+00:21:04.967 DESYNC (Hard) epoch=109 frame=1020
+  locale: f=1020 fx=1020 sc=scene_level_dice_palace_rabbit rng=90af9866 p1=c37bd572,c281e000,hp3,sm4236ccd8 p2=c300556e,c396ff98,hp4,sm424529a3
+  remoto: f=1020 fx=1020 sc=scene_level_dice_palace_rabbit rng=80b4fbdb p1=c37bd572,c281e000,hp3,sm4236ccd8 p2=c32fd571,c281e000,hp3,sm42480000
+00:21:04.967 Desync persistente: ricarico la scena scene_level_dice_palace_rabbit epoch=109
+00:21:05.366 Barriera dati seq=110 hash=8309781e sc=scene_level_dice_palace_rabbit link=True
+00:21:05.391 Messaggio 6 (43B) stato=InGame
+00:21:05.499 Reseed pre-Awake da AudioManagerComponent seq=110
+00:21:05.530 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:21:05.542 Messaggio 12 (4B) stato=InGame
+00:21:05.544 Barriera superata: scene_level_dice_palace_rabbit seq=110
+00:21:06.683 Caricamento completato: scene_level_dice_palace_rabbit epoch=110 frame=66
+00:21:14.534 DESYNC (Soft) epoch=110 frame=540
+  locale: f=540 fx=540 sc=scene_level_dice_palace_rabbit rng=f158c64a p1=c280555c,435490d9,hp4,sm421b2cd8 p2=c276aae1,42457008,hp4,sm4223e33d
+  remoto: f=540 fx=540 sc=scene_level_dice_palace_rabbit rng=f158c64a p1=c280555c,435490d9,hp4,sm421d4cd8 p2=c276aae1,42457008,hp4,sm4223e33d
+00:21:14.552 Correzione sincronizzazione 25 su scene_level_dice_palace_rabbit frame=542
+00:21:15.512 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=a2536132 p1=c3328004,c3183b60,hp4,sm4225ccd8 p2=c317800d,c281e000,hp4,sm422c633d controlli=3683 desync=29
+00:21:15.529 DESYNC (Soft) epoch=110 frame=600
+  locale: f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=a2536132 p1=c3328004,c3183b60,hp4,sm4225ccd8 p2=c317800d,c281e000,hp4,sm422c633d
+  remoto: f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=a2536132 p1=c3328004,c3183b60,hp4,sm4223acd8 p2=c317800d,c281e000,hp4,sm422c633d
+00:21:15.546 Correzione sincronizzazione 26 su scene_level_dice_palace_rabbit frame=602
+00:21:25.453 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=41ea585e p1=c35b2ac7,c28b6814,hp3,sm00000000 p2=c332d57c,c283314f,hp3,sm42480000 controlli=3693 desync=30
+00:21:35.393 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=e9ef99e6 p1=c3ca0018,c281e000,hp3,sm40ff0000 p2=c3c72acf,c281e000,hp3,sm3f080000 controlli=3703 desync=30
+00:21:45.333 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=03e4fd81 p1=c34d8031,c281e000,hp3,sm41e90000 p2=c3a02ad2,c281e000,hp3,sm41984000 controlli=3713 desync=30
+00:21:47.535 Barriera dati seq=111 hash=5d3728e3 sc=scene_level_dice_palace_main link=True
+00:21:47.538 Messaggio 6 (41B) stato=InGame
+00:21:47.660 sceneLoaded scene_load_helper active=True running=False
+00:21:48.627 Reseed pre-Awake da AudioManagerComponent seq=111
+00:21:48.656 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:21:48.731 Messaggio 12 (4B) stato=InGame
+00:21:48.733 Barriera superata: scene_level_dice_palace_main seq=111
+00:21:49.855 Caricamento completato: scene_level_dice_palace_main epoch=111 frame=65
+00:21:58.699 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=5652e395 p1=c3af0000,c396ff99,hp3,sm41e90000 p2=42dbaa90,c396ff98,hp3,sm41984000 controlli=3725 desync=30
+00:22:04.597 Barriera dati seq=112 hash=5d3728e3 sc=scene_level_dice_palace_roulette link=True
+00:22:04.606 Messaggio 6 (45B) stato=InGame
+00:22:04.718 sceneLoaded scene_load_helper active=True running=False
+00:22:05.492 Reseed pre-Awake da AudioManagerComponent seq=112
+00:22:05.524 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+00:22:05.604 Messaggio 12 (4B) stato=InGame
+00:22:05.606 Barriera superata: scene_level_dice_palace_roulette seq=112
+00:22:06.925 Caricamento completato: scene_level_dice_palace_roulette epoch=112 frame=77
+00:22:15.597 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=6c80ab44 p1=c3d7d54d,c385ff9a,hp3,sm42146000 p2=c3debffa,c385ff9a,hp3,sm41d0eccd controlli=3740 desync=30
+00:22:25.537 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=17d623bd p1=43ca0010,c385ff98,hp3,sm42480000 p2=4404a002,c385ff98,hp2,sm421d9666 controlli=3750 desync=30
+00:22:35.477 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=ca890fa5 p1=c3aa3fec,c385ff9a,hp3,sm42480000 p2=c3edaaa0,c385ff9a,hp2,sm42480000 controlli=3760 desync=30
+00:22:42.865 Barriera dati seq=113 hash=e067f3b2 sc=scene_level_dice_palace_main link=True
+00:22:42.870 Messaggio 6 (41B) stato=InGame
+00:22:42.989 sceneLoaded scene_load_helper active=True running=False
+00:22:43.954 Reseed pre-Awake da AudioManagerComponent seq=113
+00:22:43.984 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:22:44.076 Messaggio 12 (4B) stato=InGame
+00:22:44.078 Barriera superata: scene_level_dice_palace_main seq=113
+00:22:45.203 Caricamento completato: scene_level_dice_palace_main epoch=113 frame=65
+00:22:54.046 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=48d46363 p1=c3af0000,c396ff99,hp3,sm42480000 p2=42cb553b,c3631d48,hp2,sm42480000 controlli=3777 desync=30
+00:23:03.987 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=0828ce9e p1=42955550,c396ff98,hp3,sm42480000 p2=c2edaac4,c396ff98,hp2,sm42480000 controlli=3787 desync=30
+00:23:13.950 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=a8055bf2 p1=c33ed554,c396ff99,hp0,sm42480000 p2=42795513,c396ff98,hp1,sm42480000 controlli=3797 desync=30
+00:23:23.900 Stato f=2400 fx=2400 sc=scene_level_dice_palace_main rng=5929fdd1 p1=428d0007,c396ff98,hp1,sm3fcc0000 p2=c28b5582,c396ff98,hp1,sm42480000 controlli=3807 desync=30
+00:23:33.857 Stato f=3000 fx=3000 sc=scene_level_dice_palace_main rng=17a0df1b p1=c3884000,c313ecce,hp0,sm40a50000 p2=c3b94005,c30a88bd,hp0,sm42480000 controlli=3817 desync=30
+00:23:41.625 Barriera dati seq=114 hash=264e0ec2 sc=scene_level_dice_palace_main link=True
+00:23:41.631 Messaggio 6 (41B) stato=InGame
+00:23:41.747 Reseed pre-Awake da AudioManagerComponent seq=114
+00:23:41.781 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:23:41.784 Messaggio 12 (4B) stato=InGame
+00:23:41.785 Barriera superata: scene_level_dice_palace_main seq=114
+00:23:42.915 Caricamento completato: scene_level_dice_palace_main epoch=114 frame=65
+00:23:51.760 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=b18d5a64 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=3834 desync=30
+00:24:01.701 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=b18d5a64 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=3844 desync=30
+00:24:11.641 Stato f=1800 fx=1800 sc=scene_level_dice_palace_main rng=b18d5a64 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=3854 desync=30
+00:24:21.581 Stato f=2400 fx=2400 sc=scene_level_dice_palace_main rng=b18d5a64 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=3864 desync=30
+00:24:31.521 Stato f=3000 fx=3000 sc=scene_level_dice_palace_main rng=b18d5a64 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c3eb0000,c396ff99,hp3,sm00000000 controlli=3874 desync=30
+00:24:41.460 Stato f=3600 fx=3600 sc=scene_level_dice_palace_main rng=c1dd47f9 p1=c3af0000,c396ff99,hp3,sm00000000 p2=4403954e,c396ff98,hp3,sm00000000 controlli=3884 desync=30
+00:24:51.400 Stato f=4200 fx=4200 sc=scene_level_dice_palace_main rng=7a689883 p1=c23f5562,4298cb44,hp3,sm00000000 p2=43a52aa3,c396ff98,hp3,sm00000000 controlli=3894 desync=30
+00:24:54.995 Barriera dati seq=115 hash=264e0ec2 sc=scene_level_dice_palace_chips link=True
+00:24:55.000 Messaggio 6 (42B) stato=InGame
+00:24:55.115 sceneLoaded scene_load_helper active=True running=False
+00:24:56.087 Reseed pre-Awake da AudioManagerComponent seq=115
+00:24:56.117 sceneLoaded scene_level_dice_palace_chips active=True running=False
+00:24:56.197 Messaggio 12 (4B) stato=InGame
+00:24:56.199 Barriera superata: scene_level_dice_palace_chips seq=115
+00:24:57.517 Caricamento completato: scene_level_dice_palace_chips epoch=115 frame=77
+00:25:06.164 Stato f=600 fx=600 sc=scene_level_dice_palace_chips rng=93d13c78 p1=c1b00042,c388ff98,hp3,sm40831998 p2=c30dfffd,c388ff98,hp3,sm40a54cca controlli=3907 desync=30
+00:25:16.112 Stato f=1200 fx=1200 sc=scene_level_dice_palace_chips rng=3623b179 p1=c19d55ad,c388ff98,hp3,sm41394005 p2=432eaaab,c388ff98,hp3,sm414d333b controlli=3917 desync=30
+00:25:26.061 Stato f=1800 fx=1800 sc=scene_level_dice_palace_chips rng=2bee1fbf p1=4316d559,c388ff98,hp3,sm419879a4 p2=43cb2aa5,c388ff98,hp2,sm41876008 controlli=3927 desync=30
+00:25:36.001 Stato f=2400 fx=2400 sc=scene_level_dice_palace_chips rng=f06994bd p1=c391c001,c388ff99,hp3,sm41e56ce2 p2=c2895572,c388ff98,hp2,sm41d179ac controlli=3937 desync=30
+00:25:37.010 DESYNC (Soft) epoch=115 frame=2460
+  locale: f=2460 fx=2460 sc=scene_level_dice_palace_chips rng=5c7a4be9 p1=c391c001,c388ff99,hp3,sm41e9b349 p2=c2895572,c388ff98,hp2,sm41d72ce0
+  remoto: f=2460 fx=2460 sc=scene_level_dice_palace_chips rng=5c7a4be9 p1=c391c001,c388ff99,hp3,sm41eb2016 p2=c2895572,c388ff98,hp2,sm41d5c013
+00:25:37.028 Correzione sincronizzazione 27 su scene_level_dice_palace_chips frame=2462
+00:25:42.879 Barriera dati seq=116 hash=9f42292f sc=scene_level_dice_palace_main link=True
+00:25:42.889 Messaggio 6 (41B) stato=InGame
+00:25:43.002 sceneLoaded scene_load_helper active=True running=False
+00:25:43.955 Reseed pre-Awake da AudioManagerComponent seq=116
+00:25:43.985 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:25:44.074 Messaggio 12 (4B) stato=InGame
+00:25:44.076 Barriera superata: scene_level_dice_palace_main seq=116
+00:25:45.200 Caricamento completato: scene_level_dice_palace_main epoch=116 frame=65
+00:25:54.045 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=ea6a4993 p1=c3af0000,c396ff99,hp3,sm41f0d34a p2=43a1154e,c396ff98,hp2,sm41da067a controlli=3953 desync=31
+00:26:01.698 Barriera dati seq=117 hash=9f42292f sc=scene_level_dice_palace_domino link=True
+00:26:01.706 Messaggio 6 (43B) stato=InGame
+00:26:01.818 sceneLoaded scene_load_helper active=True running=False
+00:26:02.692 Reseed pre-Awake da AudioManagerComponent seq=117
+00:26:02.723 sceneLoaded scene_level_dice_palace_domino active=True running=False
+00:26:02.786 Messaggio 12 (4B) stato=InGame
+00:26:02.789 Barriera superata: scene_level_dice_palace_domino seq=117
+00:26:04.110 Caricamento completato: scene_level_dice_palace_domino epoch=117 frame=77
+00:26:12.757 Stato f=600 fx=600 sc=scene_level_dice_palace_domino rng=99545376 p1=c38b8009,c3857f99,hp4,sm420e8004 p2=c378556f,c3401d4a,hp3,sm4203d00a controlli=3970 desync=31
+00:26:22.710 Stato f=1200 fx=1200 sc=scene_level_dice_palace_domino rng=2188f80e p1=4225ffba,c3857f98,hp3,sm4239f652 p2=42d0ffbe,c3857f98,hp2,sm422afff4 controlli=3980 desync=31
+00:26:32.651 Stato f=1800 fx=1800 sc=scene_level_dice_palace_domino rng=9de08c9f p1=c340556c,c3857f99,hp2,sm42480000 p2=c2a90078,c3857f98,hp2,sm42480000 controlli=3990 desync=31
+00:26:42.590 Stato f=2400 fx=2400 sc=scene_level_dice_palace_domino rng=9f72b827 p1=c30b3910,422d1ff4,hp1,sm402affff p2=4185527a,c2b2bab2,hp2,sm42480000 controlli=4000 desync=31
+00:26:52.530 Stato f=3000 fx=3000 sc=scene_level_dice_palace_domino rng=c6e54c4c p1=c3de8ed0,c3857f99,hp1,sm40e9b32e p2=c325805c,c301cf9f,hp2,sm42480000 controlli=4010 desync=31
+00:26:53.158 Barriera dati seq=118 hash=59b2f1c4 sc=scene_level_dice_palace_main link=True
+00:26:53.173 Messaggio 6 (41B) stato=InGame
+00:26:53.293 sceneLoaded scene_load_helper active=True running=False
+00:26:54.246 Reseed pre-Awake da AudioManagerComponent seq=118
+00:26:54.276 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:26:54.360 Messaggio 12 (4B) stato=InGame
+00:26:54.362 Barriera superata: scene_level_dice_palace_main seq=118
+00:26:55.486 Caricamento completato: scene_level_dice_palace_main epoch=118 frame=65
+00:27:04.331 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=e94179e3 p1=c3af0000,c396ff99,hp1,sm40e9b32e p2=432f2a9e,c396ff98,hp2,sm42480000 controlli=4020 desync=31
+00:27:08.910 Barriera dati seq=119 hash=59b2f1c4 sc=scene_level_dice_palace_rabbit link=True
+00:27:08.925 Messaggio 6 (43B) stato=InGame
+00:27:09.029 sceneLoaded scene_load_helper active=True running=False
+00:27:09.813 Reseed pre-Awake da AudioManagerComponent seq=119
+00:27:09.844 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:27:09.956 Messaggio 12 (4B) stato=InGame
+00:27:09.958 Barriera superata: scene_level_dice_palace_rabbit seq=119
+00:27:11.275 Caricamento completato: scene_level_dice_palace_rabbit epoch=119 frame=77
+00:27:19.923 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=1342ee81 p1=c2b1555b,4335d056,hp0,sm41415997 p2=c1f40075,c292ac49,hp1,sm42480000 controlli=4034 desync=31
+00:27:21.778 Barriera dati seq=120 hash=d5412b1b sc=scene_level_dice_palace_main link=True
+00:27:21.780 Messaggio 6 (41B) stato=InGame
+00:27:21.898 sceneLoaded scene_load_helper active=True running=False
+00:27:22.898 Reseed pre-Awake da AudioManagerComponent seq=120
+00:27:22.929 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:27:22.984 Messaggio 12 (4B) stato=InGame
+00:27:22.985 Barriera superata: scene_level_dice_palace_main seq=120
+00:27:24.111 Caricamento completato: scene_level_dice_palace_main epoch=120 frame=65
+00:27:32.957 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=6e50dd54 p1=c3af0000,c396ff99,hp3,sm00000000 p2=42115522,c396ff98,hp3,sm00000000 controlli=4045 desync=31
+00:27:40.843 Barriera dati seq=121 hash=d5412b1b sc=scene_level_dice_palace_cigar link=True
+00:27:40.857 Messaggio 6 (42B) stato=InGame
+00:27:40.964 sceneLoaded scene_load_helper active=True running=False
+00:27:41.888 Reseed pre-Awake da AudioManagerComponent seq=121
+00:27:41.919 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:27:41.969 Messaggio 12 (4B) stato=InGame
+00:27:41.971 Barriera superata: scene_level_dice_palace_cigar seq=121
+00:27:43.439 Caricamento completato: scene_level_dice_palace_cigar epoch=121 frame=86
+00:27:51.989 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=c9f98cec p1=43b72aaa,c2ff948f,hp4,sm40aa0000 p2=43e21553,c2ff948e,hp4,sm3f08cccc controlli=4062 desync=31
+00:28:01.929 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=816f8290 p1=4382d554,c2ff948e,hp3,sm41ae4000 p2=44057554,c2ff948e,hp4,sm415d0ccd controlli=4072 desync=31
+00:28:11.869 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=c87a0396 p1=c39fc009,c2fff37f,hp3,sm421b2000 p2=c39beaac,c2fff37f,hp3,sm41e58666 controlli=4082 desync=31
+00:28:21.826 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=f1db4e4c p1=43cc554b,c2ff948f,hp3,sm42480000 p2=43af8004,c2ff948e,hp3,sm4238e333 controlli=4092 desync=31
+00:28:31.766 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=4eadefbc p1=c38b5558,c2fff380,hp3,sm42480000 p2=c3dc7ffa,c2fff380,hp2,sm42480000 controlli=4102 desync=31
+00:28:35.160 Barriera dati seq=122 hash=b45796fc sc=scene_level_dice_palace_main link=True
+00:28:35.163 Messaggio 6 (41B) stato=InGame
+00:28:35.292 sceneLoaded scene_load_helper active=True running=False
+00:28:36.249 Reseed pre-Awake da AudioManagerComponent seq=122
+00:28:36.281 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:28:36.355 Messaggio 12 (4B) stato=InGame
+00:28:36.357 Barriera superata: scene_level_dice_palace_main seq=122
+00:28:37.483 Caricamento completato: scene_level_dice_palace_main epoch=122 frame=65
+00:28:46.345 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=1e047064 p1=c3862aae,c396ff99,hp3,sm42480000 p2=430e7ff3,c396ff98,hp2,sm42480000 controlli=4115 desync=31
+00:28:53.568 Barriera dati seq=123 hash=b45796fc sc=scene_level_dice_palace_rabbit link=True
+00:28:53.572 Messaggio 6 (43B) stato=InGame
+00:28:53.687 sceneLoaded scene_load_helper active=True running=False
+00:28:54.505 Reseed pre-Awake da AudioManagerComponent seq=123
+00:28:54.536 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:28:54.588 Messaggio 12 (4B) stato=InGame
+00:28:54.590 Barriera superata: scene_level_dice_palace_rabbit seq=123
+00:28:55.908 Caricamento completato: scene_level_dice_palace_rabbit epoch=123 frame=77
+00:29:04.556 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=9014d89e p1=c37c0007,c27e900d,hp3,sm00000000 p2=c3692abb,c0b97c18,hp2,sm00000000 controlli=4132 desync=31
+00:29:14.495 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=1f3ce06e p1=c35caaab,c281e000,hp3,sm41328000 p2=c3398023,c281e000,hp2,sm41aab333 controlli=4142 desync=31
+00:29:24.435 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=0661fffc p1=c386c00c,c281e000,hp2,sm41d04000 p2=c3342aea,c281e000,hp1,sm4212f99a controlli=4152 desync=31
+00:29:34.375 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=b5a0a5ef p1=c3840015,c281e000,hp2,sm4214c000 p2=c3885590,c281e000,hp1,sm4243d99a controlli=4162 desync=31
+00:29:39.030 Barriera dati seq=124 hash=6fb207b3 sc=scene_level_dice_palace_main link=True
+00:29:39.032 Messaggio 6 (41B) stato=InGame
+00:29:39.158 sceneLoaded scene_load_helper active=True running=False
+00:29:40.142 Reseed pre-Awake da AudioManagerComponent seq=124
+00:29:40.175 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:29:40.246 Messaggio 12 (4B) stato=InGame
+00:29:40.248 Barriera superata: scene_level_dice_palace_main seq=124
+00:29:41.373 Caricamento completato: scene_level_dice_palace_main epoch=124 frame=65
+00:29:50.219 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=a4fdc510 p1=c3af0000,c396ff99,hp2,sm42190000 p2=c09001a2,42ce4108,hp1,sm42480000 controlli=4176 desync=31
+00:30:00.159 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=5a8f51d4 p1=c3af0000,c396ff99,hp2,sm42190000 p2=c14aab74,c396ff98,hp1,sm42480000 controlli=4186 desync=31
+00:30:00.722 Barriera dati seq=125 hash=6fb207b3 sc=scene_level_dice_palace_roulette link=True
+00:30:00.729 Messaggio 6 (45B) stato=InGame
+00:30:00.839 sceneLoaded scene_load_helper active=True running=False
+00:30:01.609 Reseed pre-Awake da AudioManagerComponent seq=125
+00:30:01.639 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+00:30:01.712 Messaggio 12 (4B) stato=InGame
+00:30:01.715 Barriera superata: scene_level_dice_palace_roulette seq=125
+00:30:03.033 Caricamento completato: scene_level_dice_palace_roulette epoch=125 frame=77
+00:30:11.680 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=918b2aae p1=c3afaab6,c385ff9a,hp2,sm4234a000 p2=c3db555b,c385ff9a,hp1,sm42480000 controlli=4196 desync=31
+00:30:21.625 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=f2b54cc6 p1=c38f0009,c385ff9a,hp2,sm42480000 p2=42c45540,c385ff98,hp1,sm42480000 controlli=4206 desync=31
+00:30:31.565 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=ebb96f3d p1=43ee954b,c385ff98,hp2,sm42480000 p2=43fb954e,c385ff98,hp1,sm42480000 controlli=4216 desync=31
+00:30:39.416 Barriera dati seq=126 hash=a1eac7d1 sc=scene_level_dice_palace_main link=True
+00:30:39.433 Messaggio 6 (41B) stato=InGame
+00:30:39.551 sceneLoaded scene_load_helper active=True running=False
+00:30:40.531 Reseed pre-Awake da AudioManagerComponent seq=126
+00:30:40.563 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:30:40.629 Messaggio 12 (4B) stato=InGame
+00:30:40.631 Barriera superata: scene_level_dice_palace_main seq=126
+00:30:41.760 Caricamento completato: scene_level_dice_palace_main epoch=126 frame=65
+00:30:50.605 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=8614c8f5 p1=c0e0005c,c396ff98,hp2,sm42480000 p2=c40bf556,c396ff9a,hp1,sm42480000 controlli=4233 desync=31
+00:31:00.546 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=a318c18e p1=41cd5540,c2c24ec5,hp2,sm42480000 p2=c40bf556,c396ff9a,hp1,sm42480000 controlli=4243 desync=31
+00:31:03.129 Barriera dati seq=127 hash=a1eac7d1 sc=scene_level_dice_palace_eight_ball link=True
+00:31:03.139 Messaggio 6 (47B) stato=InGame
+00:31:03.248 sceneLoaded scene_load_helper active=True running=False
+00:31:04.041 Reseed pre-Awake da AudioManagerComponent seq=127
+00:31:04.074 sceneLoaded scene_level_dice_palace_eight_ball active=True running=False
+00:31:04.157 Messaggio 12 (4B) stato=InGame
+00:31:04.159 Barriera superata: scene_level_dice_palace_eight_ball seq=127
+00:31:05.490 Caricamento completato: scene_level_dice_palace_eight_ball epoch=127 frame=77
+00:31:14.137 Stato f=600 fx=600 sc=scene_level_dice_palace_eight_ball rng=ab0b5f96 p1=c2a10006,c3837f98,hp2,sm3fcc0000 p2=42ebffe4,c3837f98,hp1,sm42480000 controlli=4255 desync=31
+00:31:24.077 Stato f=1200 fx=1200 sc=scene_level_dice_palace_eight_ball rng=7ce1f963 p1=c34b0009,c3837f99,hp2,sm417f0000 p2=c39d6ab1,c3837f99,hp1,sm42480000 controlli=4265 desync=31
+00:31:34.022 Stato f=1800 fx=1800 sc=scene_level_dice_palace_eight_ball rng=f3c8c560 p1=c15d55a4,c3837f98,hp2,sm41ee0000 p2=43adfffe,c34ed5c2,hp1,sm42480000 controlli=4275 desync=31
+00:31:43.961 Stato f=2400 fx=2400 sc=scene_level_dice_palace_eight_ball rng=8e930a42 p1=42c8fff6,c3837f98,hp2,sm42190000 p2=43957ff9,c3837f98,hp1,sm40bc1996 controlli=4285 desync=31
+00:31:50.050 Messaggio 6 (41B) stato=InGame
+00:31:50.051 Barriera dati seq=128 hash=f60d5648 sc=scene_level_dice_palace_main link=True
+00:31:50.179 sceneLoaded scene_load_helper active=True running=False
+00:31:51.146 Reseed pre-Awake da AudioManagerComponent seq=128
+00:31:51.177 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:31:51.238 Messaggio 12 (4B) stato=InGame
+00:31:51.240 Barriera superata: scene_level_dice_palace_main seq=128
+00:31:52.369 Caricamento completato: scene_level_dice_palace_main epoch=128 frame=65
+00:32:01.214 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=98065c87 p1=c4200000,c396ff9a,hp2,sm42190000 p2=c3eb0000,c396ff99,hp1,sm40bc1996 controlli=4301 desync=31
+00:32:11.157 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=8c66b0f8 p1=c3a8eaa8,c396ff99,hp3,sm42190000 p2=c3eb0000,c396ff99,hp2,sm40bc1996 controlli=4311 desync=31
+00:32:11.487 Barriera dati seq=129 hash=f60d5648 sc=scene_level_dice_palace_flying_memory link=True
+00:32:11.498 Messaggio 6 (50B) stato=InGame
+00:32:11.608 sceneLoaded scene_load_helper active=True running=False
+00:32:12.219 Reseed pre-Awake da AudioManagerComponent seq=129
+00:32:12.251 sceneLoaded scene_level_dice_palace_flying_memory active=True running=False
+00:32:12.318 Messaggio 12 (4B) stato=InGame
+00:32:12.320 Barriera superata: scene_level_dice_palace_flying_memory seq=129
+00:32:13.640 Caricamento completato: scene_level_dice_palace_flying_memory epoch=129 frame=77
+00:32:22.291 Stato f=600 fx=600 sc=scene_level_dice_palace_flying_memory rng=298c1ae5 p1=c2a1d54a,c3a28268,hp3,sm42190000 p2=433ebc53,c32b629e,hp2,sm40bc1996 controlli=4321 desync=31
+00:32:32.231 Stato f=1200 fx=1200 sc=scene_level_dice_palace_flying_memory rng=4256ccfc p1=c4050709,41326877,hp3,sm42480000 p2=c40f6b96,3fae7a3c,hp1,sm41360ccb controlli=4331 desync=31
+00:32:42.175 Stato f=1800 fx=1800 sc=scene_level_dice_palace_flying_memory rng=773468c1 p1=c3b13410,c25f5552,hp3,sm3f400000 p2=c36727ae,43466040,hp1,sm414e0ccb controlli=4341 desync=31
+00:32:52.115 Stato f=2400 fx=2400 sc=scene_level_dice_palace_flying_memory rng=353b8cc2 p1=435aa957,c36500f9,hp2,sm3f400000 p2=c3c87fa9,421bf7b1,hp1,sm414e0ccb controlli=4351 desync=31
+00:33:02.058 Stato f=3000 fx=3000 sc=scene_level_dice_palace_flying_memory rng=c7dee4bd p1=c3c6f371,c3038000,hp1,sm40880000 p2=432abfdf,438551ba,hp1,sm418d0666 controlli=4361 desync=31
+00:33:12.003 Stato f=3600 fx=3600 sc=scene_level_dice_palace_flying_memory rng=84f5b1da p1=c41020f8,3e39cf70,hp1,sm410c0000 p2=c40e7253,c269d7b6,hp1,sm41c10666 controlli=4371 desync=31
+00:33:21.944 Stato f=4200 fx=4200 sc=scene_level_dice_palace_flying_memory rng=6c5bab15 p1=c39cc1e4,c22a7d8a,hp1,sm41500000 p2=4301d5ff,4393ab5a,hp1,sm41d50666 controlli=4381 desync=31
+00:33:31.885 Stato f=4800 fx=4800 sc=scene_level_dice_palace_flying_memory rng=0e4b1568 p1=c3de4e70,c3975a26,hp0,sm41920000 p2=c3c691b9,c1d0dd68,hp1,sm41ef0666 controlli=4391 desync=31
+00:33:41.827 Stato f=5400 fx=5400 sc=scene_level_dice_palace_flying_memory rng=1f67c06d p1=c2c97abb,c2a324f0,hp1,sm41bc0000 p2=c3bcdb90,c273d4a8,hp1,sm422f8333 controlli=4401 desync=31
+00:33:51.766 Stato f=6000 fx=6000 sc=scene_level_dice_palace_flying_memory rng=b9ef95f3 p1=c3fdc47a,43035207,hp1,sm41d60000 p2=c40f5404,43929924,hp1,sm423a8333 controlli=4411 desync=31
+00:34:01.707 Stato f=6600 fx=6600 sc=scene_level_dice_palace_flying_memory rng=eea90c08 p1=c28f4ef9,c35b947b,hp1,sm42000000 p2=418945f7,c346326a,hp1,sm42478333 controlli=4421 desync=31
+00:34:11.648 Stato f=7200 fx=7200 sc=scene_level_dice_palace_flying_memory rng=dcbc918e p1=c3f09556,c294aaa0,hp1,sm42220000 p2=c40e8002,41900002,hp1,sm42480000 controlli=4431 desync=31
+00:34:13.849 Barriera dati seq=130 hash=aa008e04 sc=scene_level_dice_palace_main link=True
+00:34:13.880 Messaggio 6 (41B) stato=InGame
+00:34:13.996 sceneLoaded scene_load_helper active=True running=False
+00:34:14.952 Reseed pre-Awake da AudioManagerComponent seq=130
+00:34:14.984 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:34:15.039 Messaggio 12 (4B) stato=InGame
+00:34:15.041 Barriera superata: scene_level_dice_palace_main seq=130
+00:34:16.166 Caricamento completato: scene_level_dice_palace_main epoch=130 frame=65
+00:34:25.014 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=11f817ea p1=c31a0003,c396ff99,hp1,sm42220000 p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=4443 desync=31
+00:34:34.954 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=8f6a18ea p1=44200000,c396ff98,hp1,sm42220000 p2=c3912ab2,c396ff99,hp1,sm42480000 controlli=4453 desync=31
+00:34:35.516 Barriera dati seq=131 hash=aa008e04 sc=scene_level_dice_palace_booze link=True
+00:34:35.531 Messaggio 6 (42B) stato=InGame
+00:34:35.637 sceneLoaded scene_load_helper active=True running=False
+00:34:36.442 Reseed pre-Awake da AudioManagerComponent seq=131
+00:34:36.474 sceneLoaded scene_level_dice_palace_booze active=True running=False
+00:34:36.595 Messaggio 12 (4B) stato=InGame
+00:34:36.597 Barriera superata: scene_level_dice_palace_booze seq=131
+00:34:37.919 Caricamento completato: scene_level_dice_palace_booze epoch=131 frame=77
+00:34:46.568 Stato f=600 fx=600 sc=scene_level_dice_palace_booze rng=46fd1706 p1=c38c8002,c39c7f99,hp1,sm423f1cc6 p2=c3e51555,c39c7f99,hp0,sm42480000 controlli=4463 desync=31
+00:34:56.508 Stato f=1200 fx=1200 sc=scene_level_dice_palace_booze rng=7b5871af p1=c398c002,c31086b1,hp1,sm00000000 p2=c400d554,c304ff35,hp1,sm42480000 controlli=4473 desync=31
+00:35:06.468 Stato f=1800 fx=1800 sc=scene_level_dice_palace_booze rng=3fbb0211 p1=c3d17ffc,c39c7f99,hp1,sm3fe40001 p2=c3c46aad,c39c7f99,hp0,sm42480000 controlli=4483 desync=31
+00:35:16.408 Stato f=2400 fx=2400 sc=scene_level_dice_palace_booze rng=673beb04 p1=c3b8fffe,c39c7f99,hp0,sm41507336 p2=c3dceaab,c39c7f99,hp1,sm3f080000 controlli=4493 desync=31
+00:35:26.353 Stato f=3000 fx=3000 sc=scene_level_dice_palace_booze rng=f385af21 p1=c3b8fffe,c39c7f99,hp0,sm41507336 p2=c3a3c005,c39c7f99,hp0,sm3f080000 controlli=4503 desync=31
+00:35:27.230 Barriera dati seq=132 hash=5cbd7015 sc=scene_level_dice_palace_main link=True
+00:35:27.245 Messaggio 6 (41B) stato=InGame
+00:35:27.360 sceneLoaded scene_load_helper active=True running=False
+00:35:28.329 Reseed pre-Awake da AudioManagerComponent seq=132
+00:35:28.363 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:35:28.437 Messaggio 12 (4B) stato=InGame
+00:35:28.439 Barriera superata: scene_level_dice_palace_main seq=132
+00:35:29.568 Caricamento completato: scene_level_dice_palace_main epoch=132 frame=65
+00:35:37.401 Barriera dati seq=133 hash=5cbd7015 sc=scene_level_dice_palace_main link=True
+00:35:37.410 Messaggio 6 (41B) stato=InGame
+00:35:37.521 Reseed pre-Awake da AudioManagerComponent seq=133
+00:35:37.558 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:35:37.563 Messaggio 12 (4B) stato=InGame
+00:35:37.564 Barriera superata: scene_level_dice_palace_main seq=133
+00:35:38.700 Caricamento completato: scene_level_dice_palace_main epoch=133 frame=65
+00:35:47.545 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=35ab7817 p1=c4200000,c396ff9a,hp3,sm00000000 p2=c3adc005,c396ff99,hp3,sm00000000 controlli=4521 desync=31
+00:35:49.467 Barriera dati seq=134 hash=5cbd7015 sc=scene_level_dice_palace_cigar link=True
+00:35:49.469 Messaggio 6 (42B) stato=InGame
+00:35:49.586 sceneLoaded scene_load_helper active=True running=False
+00:35:50.476 Reseed pre-Awake da AudioManagerComponent seq=134
+00:35:50.507 sceneLoaded scene_level_dice_palace_cigar active=True running=False
+00:35:50.588 Messaggio 12 (4B) stato=InGame
+00:35:50.590 Barriera superata: scene_level_dice_palace_cigar seq=134
+00:35:52.061 Caricamento completato: scene_level_dice_palace_cigar epoch=134 frame=86
+00:36:00.560 Stato f=600 fx=600 sc=scene_level_dice_palace_cigar rng=a953e4aa p1=c38c155a,42b75b7c,hp3,sm40ff0000 p2=c3dd4001,c2fff37f,hp2,sm40aa0000 controlli=4532 desync=31
+00:36:10.501 Stato f=1200 fx=1200 sc=scene_level_dice_palace_cigar rng=aa9c34bd p1=43822aad,42df8e1c,hp2,sm419d4000 p2=439b1557,430c7fd0,hp2,sm41a18000 controlli=4542 desync=31
+00:36:20.448 Stato f=1800 fx=1800 sc=scene_level_dice_palace_cigar rng=a9fce121 p1=c3b0c005,c2fff380,hp2,sm4214c000 p2=c3c4bffa,c2fff37f,hp2,sm4212a000 controlli=4552 desync=31
+00:36:30.396 Stato f=2400 fx=2400 sc=scene_level_dice_palace_cigar rng=21c5a88a p1=43e01550,c2ff948e,hp2,sm42480000 p2=43fdeaa6,c2ff948e,hp1,sm4247c000 controlli=4562 desync=31
+00:36:40.356 Stato f=3000 fx=3000 sc=scene_level_dice_palace_cigar rng=04c5ce0e p1=43740002,c2ff948e,hp2,sm42480000 p2=43b88000,c2ff948e,hp1,sm42480000 controlli=4572 desync=31
+00:36:41.001 Messaggio 6 (41B) stato=InGame
+00:36:41.001 Barriera dati seq=135 hash=516fe01f sc=scene_level_dice_palace_main link=True
+00:36:41.129 sceneLoaded scene_load_helper active=True running=False
+00:36:42.083 Reseed pre-Awake da AudioManagerComponent seq=135
+00:36:42.114 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:36:42.198 Messaggio 12 (4B) stato=InGame
+00:36:42.200 Barriera superata: scene_level_dice_palace_main seq=135
+00:36:43.328 Caricamento completato: scene_level_dice_palace_main epoch=135 frame=65
+00:36:52.173 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=6f1f680c p1=c3af0000,c396ff99,hp2,sm42480000 p2=c3eb0000,c396ff99,hp1,sm42480000 controlli=4582 desync=31
+00:37:02.113 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=7347de90 p1=c32a5559,c396ff99,hp2,sm42480000 p2=c3b5eaaf,c396ff99,hp1,sm42480000 controlli=4592 desync=31
+00:37:03.372 Messaggio 6 (43B) stato=InGame
+00:37:03.372 Barriera dati seq=136 hash=516fe01f sc=scene_level_dice_palace_rabbit link=True
+00:37:03.490 sceneLoaded scene_load_helper active=True running=False
+00:37:04.277 Reseed pre-Awake da AudioManagerComponent seq=136
+00:37:04.308 sceneLoaded scene_level_dice_palace_rabbit active=True running=False
+00:37:04.389 Messaggio 12 (4B) stato=InGame
+00:37:04.392 Barriera superata: scene_level_dice_palace_rabbit seq=136
+00:37:05.720 Caricamento completato: scene_level_dice_palace_rabbit epoch=136 frame=77
+00:37:14.367 Stato f=600 fx=600 sc=scene_level_dice_palace_rabbit rng=aad6af52 p1=c37c0007,c281e000,hp2,sm42480000 p2=c348800f,c281e000,hp1,sm00000000 controlli=4603 desync=31
+00:37:24.309 Stato f=1200 fx=1200 sc=scene_level_dice_palace_rabbit rng=227d9906 p1=c3752ab8,c281e000,hp2,sm42480000 p2=c349d57d,c281e000,hp1,sm41108000 controlli=4613 desync=31
+00:37:34.257 Stato f=1800 fx=1800 sc=scene_level_dice_palace_rabbit rng=678c8ca7 p1=c33eaae0,c281e000,hp2,sm00000000 p2=c28355cc,c396ff98,hp1,sm41b6c000 controlli=4623 desync=31
+00:37:44.205 Stato f=2400 fx=2400 sc=scene_level_dice_palace_rabbit rng=7df9465d p1=c38eeac6,c281e000,hp1,sm41530000 p2=c38f1574,c281e000,hp1,sm41d04000 controlli=4633 desync=31
+00:37:46.227 DESYNC (Soft) epoch=136 frame=2520
+  locale: f=2520 fx=2520 sc=scene_level_dice_palace_rabbit rng=b630dd17 p1=c38eeac6,c2835b34,hp1,sm41d30000 p2=c38f1574,c2835b34,hp1,sm421f0000
+  remoto: f=2520 fx=2520 sc=scene_level_dice_palace_rabbit rng=b630dd17 p1=c38eeac6,c2835b34,hp1,sm41cec000 p2=c38f1574,c2835b34,hp1,sm421f0000
+00:37:46.246 Correzione sincronizzazione 28 su scene_level_dice_palace_rabbit frame=2522
+00:37:50.203 DESYNC (Hard) epoch=136 frame=2760
+  locale: f=2760 fx=2760 sc=scene_level_dice_palace_rabbit rng=19f95c14 p1=c3e66ac9,c2816b54,hp1,sm42030000 p2=c417800f,c2b3ce76,hp1,sm42344000
+  remoto: f=2760 fx=2760 sc=scene_level_dice_palace_rabbit rng=ee5aa790 p1=c3f8c01f,c2816b54,hp1,sm42030000 p2=c417800f,c2df149a,hp1,sm42366000
+00:37:50.221 Correzione sincronizzazione 29 su scene_level_dice_palace_rabbit frame=2762
+00:37:51.198 DESYNC (Soft) epoch=136 frame=2820
+  locale: f=2820 fx=2820 sc=scene_level_dice_palace_rabbit rng=3614d11d p1=c3f19576,c2b359ca,hp1,sm42030000 p2=c417800f,c358657d,hp1,sm42366000
+  remoto: f=2820 fx=2820 sc=scene_level_dice_palace_rabbit rng=e3ee048b p1=c3f19576,c2b359ca,hp1,sm42030000 p2=c417800f,c358657d,hp1,sm42344000
+00:37:51.215 Correzione sincronizzazione 30 su scene_level_dice_palace_rabbit frame=2822
+00:37:54.165 Stato f=3000 fx=3000 sc=scene_level_dice_palace_rabbit rng=535ca826 p1=c383557f,c281e000,hp1,sm420b8000 p2=c3665596,c281e000,hp1,sm423ee000 controlli=4643 desync=34
+00:37:56.341 Barriera dati seq=137 hash=2bfb3feb sc=scene_level_dice_palace_main link=True
+00:37:57.376 Messaggio 6 (41B) stato=InGame
+00:37:57.489 sceneLoaded scene_load_helper active=True running=False
+00:37:58.440 Reseed pre-Awake da AudioManagerComponent seq=137
+00:37:58.472 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:37:58.581 Messaggio 12 (4B) stato=InGame
+00:37:58.583 Barriera superata: scene_level_dice_palace_main seq=137
+00:37:59.712 Caricamento completato: scene_level_dice_palace_main epoch=137 frame=65
+00:38:08.557 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=077b0fc4 p1=c41ea000,c396ff9a,hp1,sm420b8000 p2=c3692abb,c396ff99,hp1,sm423ee000 controlli=4655 desync=34
+00:38:17.734 Barriera dati seq=138 hash=2bfb3feb sc=scene_level_dice_palace_roulette link=True
+00:38:17.738 Messaggio 6 (45B) stato=InGame
+00:38:17.853 sceneLoaded scene_load_helper active=True running=False
+00:38:18.639 Reseed pre-Awake da AudioManagerComponent seq=138
+00:38:18.669 sceneLoaded scene_level_dice_palace_roulette active=True running=False
+00:38:18.740 Messaggio 12 (4B) stato=InGame
+00:38:18.742 Barriera superata: scene_level_dice_palace_roulette seq=138
+00:38:20.060 Caricamento completato: scene_level_dice_palace_roulette epoch=138 frame=77
+00:38:28.708 Stato f=600 fx=600 sc=scene_level_dice_palace_roulette rng=d9d8ef2b p1=c3782a9b,c385ff9a,hp2,sm4222e000 p2=c3debffc,c385ff9a,hp2,sm42480000 controlli=4674 desync=34
+00:38:38.648 Stato f=1200 fx=1200 sc=scene_level_dice_palace_roulette rng=e479a7d3 p1=c3dc954f,c385ff9a,hp2,sm42480000 p2=c4021554,c385ff9a,hp2,sm42480000 controlli=4684 desync=34
+00:38:48.588 Stato f=1800 fx=1800 sc=scene_level_dice_palace_roulette rng=04bdebcf p1=c1a6a9f1,c385ff98,hp2,sm42480000 p2=43d21558,c385ff98,hp2,sm42480000 controlli=4694 desync=34
+00:38:55.280 Barriera dati seq=139 hash=f2ef9974 sc=scene_level_dice_palace_main link=True
+00:38:55.304 Messaggio 6 (41B) stato=InGame
+00:38:55.426 sceneLoaded scene_load_helper active=True running=False
+00:38:56.393 Reseed pre-Awake da AudioManagerComponent seq=139
+00:38:56.425 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:38:56.494 Messaggio 12 (4B) stato=InGame
+00:38:56.496 Barriera superata: scene_level_dice_palace_main seq=139
+00:38:57.618 Caricamento completato: scene_level_dice_palace_main epoch=139 frame=65
+00:39:06.464 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=4a453ff5 p1=c3af0000,c396ff99,hp2,sm42480000 p2=4231ffcb,42f86b1d,hp2,sm42480000 controlli=4710 desync=34
+00:39:16.403 Stato f=1200 fx=1200 sc=scene_level_dice_palace_main rng=07a7d7d9 p1=4115552d,c396ff98,hp2,sm42480000 p2=c3ba0004,c396ff99,hp2,sm42480000 controlli=4720 desync=34
+00:39:20.423 DESYNC (Hard) epoch=139 frame=1440
+  locale: f=1440 fx=1440 sc=scene_level_dice_palace_main rng=650323ef p1=43875c65,c3173da1,hp1,sm42480000 p2=43812aa4,c3052b77,hp1,sm42480000
+  remoto: f=1440 fx=1440 sc=scene_level_dice_palace_main rng=650323ef p1=43875c65,c3173da1,hp1,sm42480000 p2=43812aa4,c30f9620,hp0,sm42480000
+00:39:20.442 Correzione sincronizzazione 31 su scene_level_dice_palace_main frame=1442
+00:39:21.417 DESYNC (Hard) epoch=139 frame=1500
+  locale: f=1500 fx=1500 sc=scene_level_dice_palace_main rng=8cab6da8 p1=430affe3,422dd033,hp1,sm42480000 p2=43812aa4,c3052b77,hp1,sm42480000
+  remoto: f=1500 fx=1500 sc=scene_level_dice_palace_main rng=8cab6da8 p1=430affe3,422dd033,hp1,sm42480000 p2=43812aa4,c30f9620,hp0,sm42480000
+00:39:21.418 Desync persistente: ricarico la scena scene_level_dice_palace_main epoch=139
+00:39:21.815 Barriera dati seq=140 hash=9bc89a4b sc=scene_level_dice_palace_main link=True
+00:39:21.837 Messaggio 6 (41B) stato=InGame
+00:39:21.946 Reseed pre-Awake da AudioManagerComponent seq=140
+00:39:21.977 sceneLoaded scene_level_dice_palace_main active=True running=False
+00:39:21.989 Messaggio 12 (4B) stato=InGame
+00:39:21.991 Barriera superata: scene_level_dice_palace_main seq=140
+00:39:23.138 Caricamento completato: scene_level_dice_palace_main epoch=140 frame=66
+00:39:31.966 Stato f=600 fx=600 sc=scene_level_dice_palace_main rng=b3fefcb4 p1=c3af0000,c396ff99,hp3,sm00000000 p2=c235558b,c396ff98,hp3,sm00000000 controlli=4735 desync=36
+00:39:40.912 Barriera dati seq=141 hash=9bc89a4b sc=scene_map_world_4 link=True
+00:39:40.926 Messaggio 6 (30B) stato=InGame
+00:39:41.031 sceneLoaded scene_load_helper active=True running=False
+00:39:42.434 Reseed pre-Awake da AudioManagerComponent seq=141
+00:39:42.480 sceneLoaded scene_map_world_4 active=True running=False
+00:39:42.497 Messaggio 12 (4B) stato=InGame
+00:39:42.499 Barriera superata: scene_map_world_4 seq=141
+00:39:43.918 Caricamento completato: scene_map_world_4 epoch=141 frame=83
+00:39:49.750 Fine sessione: #partner_quit
+00:39:49.750 Link chiuso: #partner_quit
